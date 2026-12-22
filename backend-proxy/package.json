@@ -1,0 +1,17 @@
+{
+  "name": "medipedia-id-backend-proxy",
+  "version": "1.0.0",
+  "description": "Backend proxy Node.js/Express untuk Medipedia ID (WHO ICD-11 API v2 & openFDA Drug Label API)",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "helmet": "^8.0.0"
+  }
+}

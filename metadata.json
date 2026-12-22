@@ -1,0 +1,6 @@
+{
+  "name": "Medipedia ID",
+  "description": "Ensiklopedia penyakit WHO ICD-11, informasi obat openFDA & BPOM/KFA SATUSEHAT, cek interaksi obat, dan sumber kode Flutter APK + Express backend proxy berbahasa Indonesia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

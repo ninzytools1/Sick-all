@@ -1,0 +1,3045 @@
+{
+  "meta": {
+    "version": "1.0.0",
+    "icd11Release": "2026-01",
+    "updatedAt": "2026-12-01"
+  },
+  "chapters": [
+    {
+      "code": "01",
+      "titleId": "Penyakit infeksi atau parasit tertentu",
+      "titleEn": "Certain infectious or parasitic diseases",
+      "descriptionId": "Infeksi bakteri, virus, jamur, dan parasit termasuk demam berdarah, tuberkulosis, tifoid, dan malaria.",
+      "subcategories": [
+        "Infeksi Bakteri",
+        "Infeksi Virus (Arbovirus)",
+        "Infeksi Saluran Cerna",
+        "Infeksi Parasit"
+      ],
+      "whoUri": "http://id.who.int/icd/release/11/2026-01/mms/1435254666"
+    },
+    {
+      "code": "02",
+      "titleId": "Neoplasma (tumor jinak, kanker/ganas, dll.)",
+      "titleEn": "Neoplasms",
+      "descriptionId": "Pertumbuhan jaringan abnormal baik jinak, in situ, maupun ganas (kanker).",
+      "subcategories": [
+        "Neoplasma Ganas",
+        "Neoplasma Jinak",
+        "Neoplasma Darah & Limfoid"
+      ],
+      "whoUri": "http://id.who.int/icd/release/11/2026-01/mms/1630407678"
+    },
+    {
+      "code": "03",
+      "titleId": "Penyakit darah atau organ pembentuk darah",
+      "titleEn": "Diseases of the blood or blood-forming organs",
+      "descriptionId": "Anemia defisiensi, gangguan pembekuan darah, talasemia, dan kelainan sel darah.",
+      "subcategories": [
+        "Anemia Nutrisional",
+        "Gangguan Koagulasi",
+        "Kelainan Sumsum Tulang"
+      ],
+      "whoUri": "http://id.who.int/icd/release/11/2026-01/mms/1766440644"
+    },
+    {
+      "code": "04",
+      "titleId": "Gangguan sistem kekebalan tubuh (imun)",
+      "titleEn": "Diseases of the immune system",
+      "descriptionId": "Penyakit autoimun, alergi berat, anafilaksis, serta kondisi imunodefisiensi.",
+      "subcategories": [
+        "Penyakit Autoimun Sistemik",
+        "Reaksi Alergi & Anafilaksis",
+        "Imunodefisiensi"
+      ],
+      "whoUri": "http://id.who.int/icd/release/11/2026-01/mms/1954798891"
+    },
+    {
+      "code": "05",
+      "titleId": "Penyakit endokrin, nutrisi, atau metabolik",
+      "titleEn": "Endocrine, nutritional or metabolic diseases",
+      "descriptionId": "Diabetes melitus, gangguan tiroid, dislipidemia, obesitas, dan malnutrisi.",
+      "subcategories": [
+        "Diabetes Melitus",
+        "Gangguan Tiroid",
+        "Gangguan Metabolik & Lipid",
+        "Malnutrisi"
+      ],
+      "whoUri": "http://id.who.int/icd/release/11/2026-01/mms/21500692"
+    },
+    {
+      "code": "06",
+      "titleId": "Gangguan mental, perilaku, atau perkembangan saraf",
+      "titleEn": "Mental, behavioural or neurodevelopmental disorders",
+      "descriptionId": "Gangguan kecemasan, depresi, gangguan perkembangan saraf, dan stres pascatrauma.",
+      "subcategories": [
+        "Gangguan Mood",
+        "Gangguan Kecemasan",
+        "Gangguan Perkembangan Saraf"
+      ],
+      "whoUri": "http://id.who.int/icd/release/11/2026-01/mms/334423054"
+    },
+    {
+      "code": "07",
+      "titleId": "Gangguan tidur-bangun (sleep-wake)",
+      "titleEn": "Sleep-wake disorders",
+      "descriptionId": "Insomnia kronis, apnea tidur obstruktif, narkolepsi, dan gangguan ritme sirkadian.",
+      "subcategories": [
+        "Insomnia",
+        "Gangguan Napas Terkait Tidur",
+        "Gangguan Ritme Sirkadian"
+      ],
+      "whoUri": "http://id.who.int/icd/release/11/2026-01/mms/274880002"
+    },
+    {
+      "code": "08",
+      "titleId": "Penyakit sistem saraf",
+      "titleEn": "Diseases of the nervous system",
+      "descriptionId": "Migrain, epilepsi, neuropati perifer, stroke, dan gangguan degeneratif saraf.",
+      "subcategories": [
+        "Nyeri Kepala & Migrain",
+        "Penyakit Serebrovaskular",
+        "Epilepsi & Kejang"
+      ],
+      "whoUri": "http://id.who.int/icd/release/11/2026-01/mms/1296093776"
+    },
+    {
+      "code": "09",
+      "titleId": "Penyakit sistem penglihatan (mata)",
+      "titleEn": "Diseases of the visual system",
+      "descriptionId": "Konjungtivitis, katarak, glaukoma, kelainan refraksi, dan gangguan retina.",
+      "subcategories": [
+        "Gangguan Konjungtiva",
+        "Lensa & Katarak",
+        "Glaukoma"
+      ],
+      "whoUri": "http://id.who.int/icd/release/11/2026-01/mms/868865918"
+    },
+    {
+      "code": "10",
+      "titleId": "Penyakit telinga atau prosesus mastoid",
+      "titleEn": "Diseases of the ear or mastoid process",
+      "descriptionId": "Otitis media, otitis eksterna, vertigo vestibular, dan gangguan pendengaran.",
+      "subcategories": [
+        "Penyakit Telinga Luar",
+        "Penyakit Telinga Tengah",
+        "Gangguan Vestibular"
+      ],
+      "whoUri": "http://id.who.int/icd/release/11/2026-01/mms/1218729044"
+    },
+    {
+      "code": "11",
+      "titleId": "Penyakit sistem peredaran darah (jantung & pembuluh darah)",
+      "titleEn": "Diseases of the circulatory system",
+      "descriptionId": "Hipertensi esensial, penyakit jantung koroner, gagal jantung, dan aritmia.",
+      "subcategories": [
+        "Penyakit Hipertensi",
+        "Penyakit Jantung Iskemik",
+        "Penyakit Pembuluh Perifer"
+      ],
+      "whoUri": "http://id.who.int/icd/release/11/2026-01/mms/426429380"
+    },
+    {
+      "code": "12",
+      "titleId": "Penyakit sistem pernapasan",
+      "titleEn": "Diseases of the respiratory system",
+      "descriptionId": "ISPA, asma bronkial, pneumonia, bronkitis, dan penyakit paru obstruktif kronis.",
+      "subcategories": [
+        "Infeksi Saluran Napas Atas",
+        "Penyakit Saluran Napas Bawah",
+        "Asma & Alergi Napas"
+      ],
+      "whoUri": "http://id.who.int/icd/release/11/2026-01/mms/197934298"
+    },
+    {
+      "code": "13",
+      "titleId": "Penyakit sistem pencernaan",
+      "titleEn": "Diseases of the digestive system",
+      "descriptionId": "Gastritis, GERD, tukak lambung, hepatitis, batu empedu, dan gangguan usus.",
+      "subcategories": [
+        "Penyakit Lambung & Duodenum",
+        "Penyakit Hati & Empedu",
+        "Gangguan Usus"
+      ],
+      "whoUri": "http://id.who.int/icd/release/11/2026-01/mms/1256772020"
+    },
+    {
+      "code": "14",
+      "titleId": "Penyakit kulit",
+      "titleEn": "Diseases of the skin",
+      "descriptionId": "Dermatitis atopik, urtikaria, infeksi jamur kulit, akne vulgaris, dan psoriasis.",
+      "subcategories": [
+        "Dermatitis & Eksim",
+        "Infeksi Kulit",
+        "Penyakit Papuloskuamosa"
+      ],
+      "whoUri": "http://id.who.int/icd/release/11/2026-01/mms/1639304259"
+    },
+    {
+      "code": "15",
+      "titleId": "Penyakit sistem muskuloskeletal atau jaringan ikat (tulang, otot, sendi)",
+      "titleEn": "Diseases of the musculoskeletal system or connective tissue",
+      "descriptionId": "Osteoartritis, gout/asam urat, nyeri punggung bawah, dan osteoporosis.",
+      "subcategories": [
+        "Artropati & Radang Sendi",
+        "Kelainan Tulang Belakang",
+        "Osteopati"
+      ],
+      "whoUri": "http://id.who.int/icd/release/11/2026-01/mms/1473673350"
+    },
+    {
+      "code": "16",
+      "titleId": "Penyakit sistem genitourinaria (ginjal, saluran kemih, reproduksi)",
+      "titleEn": "Diseases of the genitourinary system",
+      "descriptionId": "Infeksi saluran kemih, batu ginjal, penyakit ginjal kronis, dan gangguan ginekologi.",
+      "subcategories": [
+        "Infeksi Saluran Kemih",
+        "Nefrolitiasis",
+        "Penyakit Ginjal Kronis"
+      ],
+      "whoUri": "http://id.who.int/icd/release/11/2026-01/mms/30659757"
+    },
+    {
+      "code": "17",
+      "titleId": "Kondisi terkait kesehatan seksual",
+      "titleEn": "Conditions related to sexual health",
+      "descriptionId": "Disfungsi seksual, gangguan kesesuaian gender, dan konseling kesehatan seksual.",
+      "subcategories": [
+        "Disfungsi Seksual",
+        "Kesehatan Reproduksi"
+      ],
+      "whoUri": "http://id.who.int/icd/release/11/2026-01/mms/577470983"
+    },
+    {
+      "code": "18",
+      "titleId": "Kehamilan, persalinan, dan masa nifas",
+      "titleEn": "Pregnancy, childbirth or the puerperium",
+      "descriptionId": "Hipertensi gestasional, preeklamsia, hiperemesis gravidarum, dan komplikasi nifas.",
+      "subcategories": [
+        "Komplikasi Kehamilan",
+        "Persalinan",
+        "Masa Nifas"
+      ],
+      "whoUri": "http://id.who.int/icd/release/11/2026-01/mms/714000734"
+    },
+    {
+      "code": "19",
+      "titleId": "Kondisi tertentu yang bermula pada masa perinatal (bayi baru lahir)",
+      "titleEn": "Certain conditions originating in the perinatal period",
+      "descriptionId": "Ikterus neonatorum, asfiksia lahir, berat badan lahir rendah, dan infeksi perinatal.",
+      "subcategories": [
+        "Gangguan Pertumbuhan Janin",
+        "Ikterus Neonatal",
+        "Infeksi Perinatal"
+      ],
+      "whoUri": "http://id.who.int/icd/release/11/2026-01/mms/1306203631"
+    },
+    {
+      "code": "20",
+      "titleId": "Anomali/kelainan perkembangan (bawaan & kromosom)",
+      "titleEn": "Developmental anomalies",
+      "descriptionId": "Kelainan jantung bawaan, bibir sumbing, dan kelainan kromosom seperti sindrom Down.",
+      "subcategories": [
+        "Anomali Kongenital Struktural",
+        "Kelainan Kromosom"
+      ],
+      "whoUri": "http://id.who.int/icd/release/11/2026-01/mms/223744320"
+    },
+    {
+      "code": "21",
+      "titleId": "Gejala, tanda, atau temuan klinis yang belum terklasifikasi di tempat lain",
+      "titleEn": "Symptoms, signs or clinical findings, not elsewhere classified",
+      "descriptionId": "Demam yang belum diketahui sebabnya, nyeri dada non-spesifik, dan temuan lab abnormal.",
+      "subcategories": [
+        "Gejala Umum",
+        "Temuan Klinis Abnormal"
+      ],
+      "whoUri": "http://id.who.int/icd/release/11/2026-01/mms/1602669465"
+    },
+    {
+      "code": "22",
+      "titleId": "Cedera, keracunan, atau akibat lain dari penyebab eksternal",
+      "titleEn": "Injury, poisoning or certain other consequences of external causes",
+      "descriptionId": "Fraktur tulang, luka bakar, keracunan obat/bahan kimia, dan trauma kepala.",
+      "subcategories": [
+        "Cedera Kepala & Leher",
+        "Fraktur & Dislokasi",
+        "Keracunan & Luka Bakar"
+      ],
+      "whoUri": "http://id.who.int/icd/release/11/2026-01/mms/435227771"
+    },
+    {
+      "code": "23",
+      "titleId": "Penyebab eksternal kesakitan atau kematian",
+      "titleEn": "External causes of morbidity or mortality",
+      "descriptionId": "Kecelakaan lalu lintas, jatuh, paparan bahan berbahaya, dan bencana alam.",
+      "subcategories": [
+        "Cedera Transportasi",
+        "Jatuh & Trauma Mekanis",
+        "Paparan Toksin"
+      ],
+      "whoUri": "http://id.who.int/icd/release/11/2026-01/mms/850137482"
+    },
+    {
+      "code": "24",
+      "titleId": "Faktor yang memengaruhi status kesehatan & kontak dengan layanan kesehatan",
+      "titleEn": "Factors influencing health status or contact with health services",
+      "descriptionId": "Pemeriksaan kesehatan rutin, imunisasi, skrining, dan konseling pencegahan.",
+      "subcategories": [
+        "Imunisasi & Profilaksis",
+        "Pemeriksaan Rutin",
+        "Konseling Kesehatan"
+      ],
+      "whoUri": "http://id.who.int/icd/release/11/2026-01/mms/1249056269"
+    },
+    {
+      "code": "25",
+      "titleId": "Kode untuk tujuan khusus",
+      "titleEn": "Codes for special purposes",
+      "descriptionId": "Penetapan darurat penyakit baru atau kode sementara untuk kebutuhan surveilans global.",
+      "subcategories": [
+        "Penetapan Darurat Internasional",
+        "Kode Surveilans"
+      ],
+      "whoUri": "http://id.who.int/icd/release/11/2026-01/mms/1596590595"
+    },
+    {
+      "code": "26",
+      "titleId": "Bab Tambahan: Kondisi pengobatan tradisional",
+      "titleEn": "Supplementary Chapter Traditional Medicine Conditions",
+      "descriptionId": "Pola sindrom dan gangguan menurut terminologi pengobatan tradisional terstandar WHO.",
+      "subcategories": [
+        "Pola Organ & Qi",
+        "Pola Faktor Lingkungan"
+      ],
+      "whoUri": "http://id.who.int/icd/release/11/2026-01/mms/718687701"
+    },
+    {
+      "code": "V",
+      "titleId": "Bagian tambahan penilaian fungsi (functioning assessment)",
+      "titleEn": "Supplementary section for functioning assessment",
+      "descriptionId": "Penilaian kapasitas fungsional dan disabilitas mengacu pada kerangka WHODAS 2.0 / ICF.",
+      "subcategories": [
+        "Mobilitas & Perawatan Diri",
+        "Partisipasi Sosial",
+        "Aktivitas Harian"
+      ],
+      "whoUri": "http://id.who.int/icd/release/11/2026-01/mms/231358748"
+    },
+    {
+      "code": "X",
+      "titleId": "Kode ekstensi (detail keparahan, lokasi anatomi, zat/obat, dll.)",
+      "titleEn": "Extension Codes",
+      "descriptionId": "Kode pengubah untuk tingkat keparahan, lokasi anatomi spesifik, jenis obat, dan penyebab kimia.",
+      "subcategories": [
+        "Tingkat Keparahan",
+        "Lokasi Anatomi",
+        "Zat Kimia & Obat-obatan"
+      ],
+      "whoUri": "http://id.who.int/icd/release/11/2026-01/mms/979408586"
+    }
+  ],
+  "diseases": [
+    {
+      "id": "dis-dbd",
+      "icd11Code": "1D20",
+      "chapterCode": "01",
+      "subcategory": "Infeksi Virus (Arbovirus)",
+      "commonNameId": "Demam Berdarah Dengue (DBD)",
+      "medicalName": "Dengue fever / Dengue haemorrhagic fever",
+      "summaryId": "Infeksi virus dengue yang ditularkan melalui gigitan nyamuk Aedes aegypti. Dapat berkembang dari demam tinggi mendadak menjadi fase kritis kebocoran plasma dan penurunan trombosit.",
+      "summaryEn": "Mosquito-borne viral infection causing sudden high fever, severe headache, retro-orbital pain, rash, and risk of plasma leakage or thrombocytopenia.",
+      "symptoms": [
+        "Demam tinggi mendadak",
+        "Nyeri kepala hebat",
+        "Nyeri sendi dan otot",
+        "Nyeri belakang mata",
+        "Mual dan muntah",
+        "Ruam kulit / bintik merah"
+      ],
+      "redFlags": [
+        "Nyeri perut hebat atau muntah terus-menerus",
+        "Perdarahan gusi, mimisan, muntah darah, atau BAB hitam",
+        "Tangan/kaki terasa dingin, lemas ekstrem, atau gelisah (tanda syok)",
+        "Penurunan kesadaran atau tidak buang air kecil lebih dari 6 jam"
+      ],
+      "causesRiskFactors": [
+        "Virus Dengue serotipe DENV-1 hingga DENV-4",
+        "Gigitan nyamuk Aedes aegypti & Aedes albopictus di genangan air bersih",
+        "Riwayat infeksi dengue sebelumnya meningkatkan risiko derajat berat"
+      ],
+      "homeCarePrevention": [
+        "Cukupi hidrasi dengan air putih, oralit, atau cairan elektrolit secara berkala",
+        "Istirahat total (bed rest) dan pantau suhu serta frekuensi buang air kecil",
+        "Lakukan 3M Plus (Menguras, Menutup, Mendaur ulang tempat penampungan air)",
+        "Hindari obat pereda nyeri golongan NSAID/aspirin tanpa arahan dokter karena risiko perdarahan"
+      ],
+      "relatedDrugIds": [
+        "drug-parasetamol",
+        "drug-oralit"
+      ],
+      "sumber_referensi": "WHO ICD-11 (2026-01) · Kemenkes RI Pedoman Tata Laksana Dengue",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "dis-ispa",
+      "icd11Code": "CA07.0",
+      "chapterCode": "12",
+      "subcategory": "Infeksi Saluran Napas Atas",
+      "commonNameId": "Infeksi Saluran Pernapasan Akut (ISPA / Batuk Pilek)",
+      "medicalName": "Acute upper respiratory infection",
+      "summaryId": "Peradangan akut pada saluran napas atas (hidung, sinus, faring, laring) yang paling sering disebabkan virus dan bersifat swasirna dalam 7–10 hari.",
+      "summaryEn": "Acute viral or bacterial inflammation of the upper respiratory tract characterized by nasal congestion, sore throat, cough, and low-grade fever.",
+      "symptoms": [
+        "Demam",
+        "Batuk",
+        "Hidung tersumbat atau pilek",
+        "Nyeri tenggorokan",
+        "Lemas"
+      ],
+      "redFlags": [
+        "Sesak napas, napas cepat, atau tarikan dinding dada saat bernapas",
+        "Bibir atau ujung jari tampak kebiruan",
+        "Demam tinggi bertahan lebih dari 3–5 hari tanpa perbaikan",
+        "Tidak mampu minum atau makan karena nyeri menelan berat"
+      ],
+      "causesRiskFactors": [
+        "Infeksi virus (Rhinovirus, Coronavirus, Influenza, Adenovirus)",
+        "Paparan asap rokok, polusi udara, dan udara dingin/kering",
+        "Kontak dekat dengan penderita di ruangan tertutup"
+      ],
+      "homeCarePrevention": [
+        "Perbanyak minum air hangat dan istirahat cukup",
+        "Gunakan masker saat sakit, cuci tangan rutin, dan jaga ventilasi ruangan",
+        "Kumur air garam hangat untuk membantu meredakan nyeri tenggorokan"
+      ],
+      "relatedDrugIds": [
+        "drug-parasetamol",
+        "drug-ctm",
+        "drug-cetirizin",
+        "drug-tolakangin"
+      ],
+      "sumber_referensi": "WHO ICD-11 CA07 · Kemenkes RI Panduan Praktik Klinis FKTP",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "dis-tifoid",
+      "icd11Code": "1A07",
+      "chapterCode": "01",
+      "subcategory": "Infeksi Bakteri",
+      "commonNameId": "Demam Tifoid (Tipes)",
+      "medicalName": "Typhoid fever",
+      "summaryId": "Infeksi sistemik akibat bakteri Salmonella enterica serovar Typhi yang menular melalui makanan atau air yang terkontaminasi.",
+      "summaryEn": "Systemic bacterial infection caused by Salmonella Typhi transmitted via contaminated food or water, causing prolonged step-ladder fever and GI distress.",
+      "symptoms": [
+        "Demam tinggi bertahap terutama sore/malam",
+        "Nyeri perut",
+        "Mual dan muntah",
+        "Diare atau sembelit",
+        "Nyeri kepala",
+        "Lemas"
+      ],
+      "redFlags": [
+        "Nyeri perut mendadak sangat tajam dan perut terasa kaku (curiga perforasi usus)",
+        "BAB berdarah atau berwarna hitam pekat",
+        "Penurunan kesadaran, mengigau, atau kejang"
+      ],
+      "causesRiskFactors": [
+        "Bakteri Salmonella Typhi dari makanan/minuman kurang higienis",
+        "Sanitasi lingkungan buruk dan tidak mencuci tangan sebelum makan"
+      ],
+      "homeCarePrevention": [
+        "Segera periksa ke dokter untuk konfirmasi diagnosis dan antibiotik yang tepat",
+        "Konsumsi makanan lunak rendah serat sementara waktu dan cukupi cairan",
+        "Cuci tangan dengan sabun, masak air dan makanan hingga matang sempurna"
+      ],
+      "relatedDrugIds": [
+        "drug-parasetamol",
+        "drug-azitromisin",
+        "drug-oralit"
+      ],
+      "sumber_referensi": "WHO ICD-11 1A07 · IDI Panduan Layanan Primer",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "dis-tb",
+      "icd11Code": "1B10",
+      "chapterCode": "01",
+      "subcategory": "Infeksi Bakteri",
+      "commonNameId": "Tuberkulosis Paru (TBC / TB)",
+      "medicalName": "Respiratory tuberculosis",
+      "summaryId": "Penyakit menular kronis pada paru-paru akibat bakteri Mycobacterium tuberculosis yang ditularkan melalui droplet udara saat batuk atau bersin.",
+      "summaryEn": "Chronic infectious disease caused by Mycobacterium tuberculosis primarily affecting the lungs, presenting with persistent cough, night sweats, and weight loss.",
+      "symptoms": [
+        "Batuk berdahak > 2 minggu",
+        "Demam ringan berkepanjangan",
+        "Keringat malam tanpa aktivitas",
+        "Penurunan berat badan",
+        "Sesak napas"
+      ],
+      "redFlags": [
+        "Batuk berdarah segar dalam jumlah banyak",
+        "Sesak napas berat atau nyeri dada menusuk",
+        "Penurunan kesadaran atau demam tinggi menetap"
+      ],
+      "causesRiskFactors": [
+        "Bakteri Mycobacterium tuberculosis",
+        "Kontak erat serumah dengan penderita TB aktif",
+        "Daya tahan tubuh lemah (malnutrisi, diabetes, HIV)"
+      ],
+      "homeCarePrevention": [
+        "Wajib menjalani pemeriksaan dahak/rontgen dan pengobatan OAT tuntas minimal 6 bulan di puskesmas/RS",
+        "Jangan menghentikan obat sendiri agar tidak terjadi TB kebal obat (MDR-TB)",
+        "Gunakan masker dan pastikan sinar matahari serta ventilasi udara masuk ke kamar"
+      ],
+      "relatedDrugIds": [
+        "drug-rifampisin"
+      ],
+      "sumber_referensi": "WHO ICD-11 1B10 · Kemenkes RI Program Penanggulangan TBC Nasional",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "dis-hipertensi",
+      "icd11Code": "BA00",
+      "chapterCode": "11",
+      "subcategory": "Penyakit Hipertensi",
+      "commonNameId": "Hipertensi Esensial (Tekanan Darah Tinggi)",
+      "medicalName": "Essential hypertension",
+      "summaryId": "Peningkatan tekanan darah arteri sistemik secara persisten (>= 140/90 mmHg) tanpa penyebab sekunder tunggal, sering tanpa gejala namun meningkatkan risiko stroke dan jantung.",
+      "summaryEn": "Persistently elevated systemic arterial blood pressure without a single identifiable secondary cause, increasing cardiovascular and stroke risk.",
+      "symptoms": [
+        "Sering tanpa gejala",
+        "Nyeri kepala tengkuk",
+        "Pusing",
+        "Jantung berdebar"
+      ],
+      "redFlags": [
+        "Tekanan darah >= 180/120 mmHg disertai nyeri dada atau sesak napas",
+        "Kelemahan mendadak pada satu sisi wajah/tubuh atau bicara pelo (gejala stroke)",
+        "Pandangan kabur mendadak atau nyeri kepala hebat tiba-tiba"
+      ],
+      "causesRiskFactors": [
+        "Asupan garam berlebih, obesitas, dan kurang aktivitas fisik",
+        "Riwayat keluarga hipertensi, usia lanjut, merokok, dan stres kronis"
+      ],
+      "homeCarePrevention": [
+        "Batasi asupan natrium/garam (< 5 gram per hari) dan perbanyak sayur serta buah",
+        "Olahraga aerobik teratur minimal 150 menit per minggu dan pantau tensi rutin",
+        "Minum obat antihipertensi secara teratur sesuai anjuran dokter meski tidak ada keluhan"
+      ],
+      "relatedDrugIds": [
+        "drug-amlodipin",
+        "drug-aspirin"
+      ],
+      "sumber_referensi": "WHO ICD-11 BA00 · InaSH Konsensus Penatalaksanaan Hipertensi",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "dis-dm2",
+      "icd11Code": "5A11",
+      "chapterCode": "05",
+      "subcategory": "Diabetes Melitus",
+      "commonNameId": "Diabetes Melitus Tipe 2 (Kencing Manis)",
+      "medicalName": "Type 2 diabetes mellitus",
+      "summaryId": "Gangguan metabolik kronis ditandai kadar gula darah tinggi akibat resistensi insulin dan penurunan sekresi insulin secara bertahap.",
+      "summaryEn": "Chronic metabolic disorder characterized by hyperglycaemia resulting from insulin resistance and progressive beta-cell dysfunction.",
+      "symptoms": [
+        "Sering haus (polidipsia)",
+        "Sering buang air kecil",
+        "Cepat lapar namun berat badan turun",
+        "Lemas",
+        "Kesemutan kaki",
+        "Luka sulit sembuh"
+      ],
+      "redFlags": [
+        "Napas cepat dan dalam berbau buah/aseton, mual muntah berat (curiga ketoasidosis)",
+        "Gemetar hebat, keringat dingin, bingung hingga pingsan (hipoglikemia berat)",
+        "Luka di kaki bernanah, menghitam, atau disertai demam tinggi"
+      ],
+      "causesRiskFactors": [
+        "Berat badan berlebih / obesitas sentral dan pola makan tinggi gula/karbohidrat sederhana",
+        "Riwayat diabetes dalam keluarga dan gaya hidup sedenter"
+      ],
+      "homeCarePrevention": [
+        "Atur pola makan seimbang dengan indeks glikemik rendah dan batasi minuman manis",
+        "Cek gula darah berkala, rawat kebersihan kaki setiap hari, dan rutin kontrol medis"
+      ],
+      "relatedDrugIds": [
+        "drug-metformin",
+        "drug-simvastatin"
+      ],
+      "sumber_referensi": "WHO ICD-11 5A11 · PERKENI Pedoman Pengelolaan DM Tipe 2",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "dis-gastritis",
+      "icd11Code": "DA42",
+      "chapterCode": "13",
+      "subcategory": "Penyakit Lambung & Duodenum",
+      "commonNameId": "Gastritis & Dispepsia (Maag)",
+      "medicalName": "Gastritis / Functional dyspepsia",
+      "summaryId": "Peradangan mukosa lambung atau gangguan rasa tidak nyaman pada ulu hati akibat produksi asam lambung berlebih, infeksi H. pylori, atau iritasi obat NSAID.",
+      "summaryEn": "Inflammation of the gastric mucosa or upper abdominal discomfort causing epigastric pain, bloating, nausea, and early satiety.",
+      "symptoms": [
+        "Nyeri atau perih ulu hati",
+        "Mual dan muntah",
+        "Perut kembung dan cepat kenyang",
+        "Sendawa berulang"
+      ],
+      "redFlags": [
+        "Muntah darah merah atau seperti ampas kopi",
+        "BAB berwarna hitam pekat seperti ter (melena)",
+        "Penurunan berat badan drastis tanpa sebab atau sulit menelan"
+      ],
+      "causesRiskFactors": [
+        "Pola makan tidak teratur, makanan pedas/asam/berlemak, kafein berlebih",
+        "Penggunaan obat antiinflamasi NSAID jangka panjang dan infeksi Helicobacter pylori"
+      ],
+      "homeCarePrevention": [
+        "Makan porsi kecil namun lebih sering dan hindari langsung berbaring setelah makan",
+        "Kurangi kopi, alkohol, makanan sangat pedas, dan kelola stres"
+      ],
+      "relatedDrugIds": [
+        "drug-antasida",
+        "drug-omeprazol",
+        "drug-curcuma"
+      ],
+      "sumber_referensi": "WHO ICD-11 DA42 · PGI Konsensus Dispepsia Indonesia",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "dis-asma",
+      "icd11Code": "CA23",
+      "chapterCode": "12",
+      "subcategory": "Asma & Alergi Napas",
+      "commonNameId": "Asma Bronkial",
+      "medicalName": "Asthma",
+      "summaryId": "Penyakit inflamasi kronis saluran napas yang menyebabkan penyempitan bronkus reversibel dengan gejala sesak napas, mengi, dan batuk berulang.",
+      "summaryEn": "Chronic inflammatory airway disease causing episodic wheezing, breathlessness, chest tightness, and cough triggered by allergens or irritants.",
+      "symptoms": [
+        "Sesak napas",
+        "Napas berbunyi mengi (ngik)",
+        "Batuk terutama malam/dini hari",
+        "Dada terasa tertekan"
+      ],
+      "redFlags": [
+        "Tidak bisa berbicara dalam satu kalimat penuh karena sesak",
+        "Inhaler pelega tidak mempan setelah digunakan sesuai anjuran",
+        "Bibir/kuku membiru atau tampak sangat kelelahan bernapas"
+      ],
+      "causesRiskFactors": [
+        "Alergen (debu tungau, bulu hewan, serbuk sari) dan riwayat atopi keluarga",
+        "Asap rokok, polusi udara, infeksi virus napas, dan udara dingin"
+      ],
+      "homeCarePrevention": [
+        "Kenali dan hindari pemicu asma di rumah serta jaga kebersihan seprai/karpet",
+        "Selalu bawa obat pelega inhalasi yang diresepkan dokter dan pelajari teknik inhaler yang benar"
+      ],
+      "relatedDrugIds": [
+        "drug-salbutamol",
+        "drug-deksametason",
+        "drug-cetirizin"
+      ],
+      "sumber_referensi": "WHO ICD-11 CA23 · GINA & PDPI Pedoman Asma",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "dis-diare",
+      "icd11Code": "1A40",
+      "chapterCode": "01",
+      "subcategory": "Infeksi Saluran Cerna",
+      "commonNameId": "Diare Akut / Gastroenteritis",
+      "medicalName": "Gastroenteritis or colitis of infectious origin",
+      "summaryId": "Buang air besar encer lebih dari 3 kali sehari yang umumnya disebabkan infeksi virus/bakteri saluran cerna dengan risiko utama dehidrasi.",
+      "summaryEn": "Acute inflammation of the gastrointestinal tract producing frequent watery stools, abdominal cramps, and risk of fluid-electrolyte depletion.",
+      "symptoms": [
+        "BAB cair > 3 kali sehari",
+        "Nyeri atau kram perut",
+        "Mual dan muntah",
+        "Demam",
+        "Lemas"
+      ],
+      "redFlags": [
+        "Tanda dehidrasi berat: mata sangat cekung, mulut sangat kering, tidak pipis > 6 jam, atau anak tampak lemas/mengantuk terus",
+        "BAB disertai darah atau lendir kental",
+        "Demam sangat tinggi dan tidak mampu menelan cairan sama sekali"
+      ],
+      "causesRiskFactors": [
+        "Infeksi Rotavirus, Norovirus, E. coli, atau keracunan makanan",
+        "Air minum tidak matang dan kebersihan tangan kurang terjaga"
+      ],
+      "homeCarePrevention": [
+        "Berikan Oralit (cairan rehidrasi oral) setiap kali selesai BAB cair",
+        "Lanjutkan makan bergizi mudah cerna dan ASI pada bayi; hindari minuman bersoda/terlalu manis"
+      ],
+      "relatedDrugIds": [
+        "drug-oralit",
+        "drug-loperamid"
+      ],
+      "sumber_referensi": "WHO ICD-11 1A40 · Kemenkes RI Tata Laksana Diare (LINTAS Diare)",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "dis-migrain",
+      "icd11Code": "8A80",
+      "chapterCode": "08",
+      "subcategory": "Nyeri Kepala & Migrain",
+      "commonNameId": "Migrain (Sakit Kepala Sebelah)",
+      "medicalName": "Migraine",
+      "summaryId": "Gangguan nyeri kepala primer berdenyut (umumnya satu sisi kepala) berdurasi 4–72 jam yang sering disertai mual serta sensitif terhadap cahaya dan suara.",
+      "summaryEn": "Primary headache disorder presenting as recurrent pulsating unilateral headache accompanied by nausea, photophobia, and phonophobia.",
+      "symptoms": [
+        "Nyeri kepala hebat",
+        "Nyeri berdenyut di satu sisi kepala",
+        "Mual dan muntah",
+        "Silau terhadap cahaya atau bising"
+      ],
+      "redFlags": [
+        "Sakit kepala terberat seumur hidup yang muncul mendadak dalam hitungan detik",
+        "Disertai demam tinggi, kaku leher, kejang, atau kelemahan anggota gerak",
+        "Muncul pertama kali setelah usia 50 tahun atau pasca cedera kepala"
+      ],
+      "causesRiskFactors": [
+        "Faktor genetik, perubahan hormonal, kurang tidur, dan stres",
+        "Pemicu tertentu seperti cahaya silau, melewatkan makan, atau kafein berlebih"
+      ],
+      "homeCarePrevention": [
+        "Beristirahat di ruangan gelap dan tenang serta kompres dingin di dahi",
+        "Catat pemicu migrain pribadi, jaga jadwal tidur dan makan teratur"
+      ],
+      "relatedDrugIds": [
+        "drug-parasetamol",
+        "drug-ibuprofen"
+      ],
+      "sumber_referensi": "WHO ICD-11 8A80 · PERDOSSI Konsensus Nyeri Kepala",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "dis-isk",
+      "icd11Code": "GC08",
+      "chapterCode": "16",
+      "subcategory": "Infeksi Saluran Kemih",
+      "commonNameId": "Infeksi Saluran Kemih (ISK)",
+      "medicalName": "Urinary tract infection, site not specified",
+      "summaryId": "Infeksi bakteri (paling sering Escherichia coli) pada kandung kemih atau saluran kemih bagian bawah yang menimbulkan rasa perih saat berkemih.",
+      "summaryEn": "Bacterial infection affecting the urinary tract, typically causing dysuria, urinary frequency, and suprapubic discomfort.",
+      "symptoms": [
+        "Nyeri atau panas saat buang air kecil",
+        "Sering ingin berkemih namun sedikit",
+        "Nyeri perut bawah",
+        "Urine keruh atau berbau tajam"
+      ],
+      "redFlags": [
+        "Demam tinggi menggigil dan nyeri pinggang belakang (curiga infeksi naik ke ginjal)",
+        "Urine berdarah merah pekat atau muntah hebat",
+        "Terjadi pada ibu hamil atau penderita diabetes dengan gejala berat"
+      ],
+      "causesRiskFactors": [
+        "Kebiasaan menahan buang air kecil dan kurang minum air putih",
+        "Anatomi uretra wanita yang lebih pendek dan kebersihan area genital kurang tepat"
+      ],
+      "homeCarePrevention": [
+        "Perbanyak minum air putih untuk membantu membilas bakteri dari saluran kemih",
+        "Jangan menahan kencing dan konsultasikan ke dokter untuk terapi antibiotik bila diperlukan"
+      ],
+      "relatedDrugIds": [
+        "drug-amoksisilin",
+        "drug-parasetamol"
+      ],
+      "sumber_referensi": "WHO ICD-11 GC08 · IAUI Panduan Penatalaksanaan ISK",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "dis-dermatitis",
+      "icd11Code": "EA80",
+      "chapterCode": "14",
+      "subcategory": "Dermatitis & Eksim",
+      "commonNameId": "Dermatitis Atopik (Eksim Kulit)",
+      "medicalName": "Atopic eczema",
+      "summaryId": "Peradangan kulit kronis berulang yang ditandai kulit kering, kemerahan, dan rasa gatal intens, sering berkaitan dengan riwayat alergi.",
+      "summaryEn": "Chronic relapsing inflammatory skin condition characterized by dry skin, pruritus, erythema, and barrier dysfunction.",
+      "symptoms": [
+        "Ruam kulit / bintik merah",
+        "Gatal pada kulit",
+        "Kulit kering dan bersisik"
+      ],
+      "redFlags": [
+        "Luka kulit mengeluarkan nanah kuning, keropeng tebal, atau disertai demam (infeksi sekunder)",
+        "Ruam menyebar cepat disertai bengkak bibir/wajah atau sesak napas"
+      ],
+      "causesRiskFactors": [
+        "Gangguan sawar kulit dan riwayat alergi/asma dalam keluarga",
+        "Sabun berpewangi keras, cuaca ekstrem, debu, atau keringat berlebih"
+      ],
+      "homeCarePrevention": [
+        "Oleskan pelembap hipoalergenik segera setelah mandi dengan air suam-suam kuku",
+        "Gunakan sabun lembut bebas parfum dan hindari menggaruk area gatal"
+      ],
+      "relatedDrugIds": [
+        "drug-cetirizin",
+        "drug-ctm",
+        "drug-deksametason"
+      ],
+      "sumber_referensi": "WHO ICD-11 EA80 · PERDOSKI Panduan Praktik Klinis Dermatologi",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "dis-konjungtivitis",
+      "icd11Code": "9A60",
+      "chapterCode": "09",
+      "subcategory": "Gangguan Konjungtiva",
+      "commonNameId": "Konjungtivitis (Sakit Mata Merah)",
+      "medicalName": "Conjunctivitis",
+      "summaryId": "Peradangan pada selaput bening pelapis bagian putih mata (konjungtiva) akibat infeksi virus, bakteri, atau reaksi alergi.",
+      "summaryEn": "Inflammation of the conjunctiva caused by viral, bacterial, or allergic triggers, resulting in ocular redness, discharge, and irritation.",
+      "symptoms": [
+        "Mata merah dan berair",
+        "Rasa gatal atau mengganjal di mata",
+        "Kotoran mata menumpuk saat bangun"
+      ],
+      "redFlags": [
+        "Nyeri mata hebat atau penurunan tajam penglihatan / pandangan kabur",
+        "Sangat silau terhadap cahaya (fotofobia berat)",
+        "Terjadi pada pengguna lensa kontak atau bayi baru lahir"
+      ],
+      "causesRiskFactors": [
+        "Penularan melalui tangan yang menyentuh mata, handuk bersama, atau alergen udara"
+      ],
+      "homeCarePrevention": [
+        "Jangan mengucek mata, cuci tangan sebelum/sesudah membersihkan kotoran mata dengan kasa bersih",
+        "Lepas lensa kontak dan pisahkan handuk serta sarung bantal sementara waktu"
+      ],
+      "relatedDrugIds": [
+        "drug-cetirizin"
+      ],
+      "sumber_referensi": "WHO ICD-11 9A60 · PERDAMI Referensi Kesehatan Mata",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "dis-osteoartritis",
+      "icd11Code": "FA00",
+      "chapterCode": "15",
+      "subcategory": "Artropati & Radang Sendi",
+      "commonNameId": "Osteoartritis (Pengapuran Sendi)",
+      "medicalName": "Osteoarthritis",
+      "summaryId": "Penyakit sendi degeneratif akibat penipisan tulang rawan pelindung ujung tulang, sering menyerang lutut, panggul, dan jari tangan.",
+      "summaryEn": "Degenerative joint disease characterized by progressive articular cartilage breakdown, joint stiffness, and activity-related pain.",
+      "symptoms": [
+        "Nyeri sendi dan otot",
+        "Sendi terasa kaku saat pagi (< 30 menit)",
+        "Bunyi gemeretak saat sendi digerakkan"
+      ],
+      "redFlags": [
+        "Sendi bengkak mendadak, sangat panas, merah, dan disertai demam tinggi",
+        "Tidak mampu menopang berat badan atau terjadi kelainan bentuk sendi mendadak"
+      ],
+      "causesRiskFactors": [
+        "Usia lanjut, berat badan berlebih yang membebani sendi lutut, dan riwayat cedera sendi"
+      ],
+      "homeCarePrevention": [
+        "Jaga berat badan ideal dan lakukan olahraga low-impact seperti berenang atau bersepeda statis",
+        "Kompres hangat atau dingin pada sendi nyeri dan konsultasikan fisioterapi"
+      ],
+      "relatedDrugIds": [
+        "drug-parasetamol",
+        "drug-ibuprofen",
+        "drug-asam-mefenamat"
+      ],
+      "sumber_referensi": "WHO ICD-11 FA00 · IRA Rekomendasi Pengelolaan Osteoartritis",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "dis-malaria",
+      "icd11Code": "1F40",
+      "chapterCode": "01",
+      "subcategory": "Infeksi Parasit",
+      "commonNameId": "Malaria",
+      "medicalName": "Malaria due to Plasmodium falciparum / vivax",
+      "summaryId": "Penyakit infeksi parasit Plasmodium yang ditularkan oleh nyamuk Anopheles betina di wilayah endemis, ditandai siklus menggigil, demam tinggi, dan berkeringat.",
+      "summaryEn": "Vector-borne parasitic infection transmitted by Anopheles mosquitoes causing cyclical chills, high fever, sweats, and risk of organ complications.",
+      "symptoms": [
+        "Demam tinggi disertai menggigil hebat",
+        "Berkeringat banyak setelah demam turun",
+        "Nyeri kepala",
+        "Nyeri sendi dan otot",
+        "Mual dan muntah"
+      ],
+      "redFlags": [
+        "Penurunan kesadaran, mengantuk berat, atau kejang (malaria serebral)",
+        "Mata dan kulit menguning, urine berwarna gelap seperti teh",
+        "Sesak napas atau perdarahan spontan"
+      ],
+      "causesRiskFactors": [
+        "Riwayat tinggal atau bepergian ke daerah endemis malaria tanpa kelambu/profilaksis",
+        "Gigitan nyamuk Anopheles pada malam hari"
+      ],
+      "homeCarePrevention": [
+        "Segera periksa tes darah cepat (RDT) / mikroskopis di fasilitas kesehatan bila demam usai dari wilayah endemis",
+        "Gunakan kelambu berinsektisida dan losion antinyamuk saat beraktivitas malam di area endemis"
+      ],
+      "relatedDrugIds": [
+        "drug-parasetamol",
+        "drug-oralit"
+      ],
+      "sumber_referensi": "WHO ICD-11 1F40 · Kemenkes RI Buku Saku Tata Laksana Kasus Malaria",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "dis-insomnia",
+      "icd11Code": "7A00",
+      "chapterCode": "07",
+      "subcategory": "Insomnia",
+      "commonNameId": "Gangguan Tidur / Insomnia",
+      "medicalName": "Chronic insomnia / Short-term insomnia",
+      "summaryId": "Kesulitan memulai tidur, mempertahankan tidur, atau terbangun terlalu dini yang mengganggu kebugaran dan aktivitas di siang hari.",
+      "summaryEn": "Persistent difficulty initiating or maintaining sleep despite adequate opportunity, resulting in daytime fatigue and impaired functioning.",
+      "symptoms": [
+        "Sulit tidur atau sering terbangun malam",
+        "Lemas dan mengantuk di siang hari",
+        "Sulit berkonsentrasi"
+      ],
+      "redFlags": [
+        "Disertai henti napas saat tidur (mendengkur keras lalu tersedak)",
+        "Depresi berat atau pikiran menyakiti diri sendiri"
+      ],
+      "causesRiskFactors": [
+        "Paparan layar gawai sebelum tidur, konsumsi kafein sore/malam, stres, dan jadwal tidur tidak teratur"
+      ],
+      "homeCarePrevention": [
+        "Terapkan sleep hygiene: jam tidur-bangun konsisten, kamar gelap sejuk, jauhkan gawai 1 jam sebelum tidur",
+        "Hindari kopi/teh berkafein setelah pukul 14.00 dan lakukan relaksasi pernapasan"
+      ],
+      "relatedDrugIds": [
+        "drug-melatonin"
+      ],
+      "sumber_referensi": "WHO ICD-11 7A00 · PDSKJI Referensi Gangguan Tidur",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    }
+  ],
+  "drugs": [
+    {
+      "id": "drug-parasetamol",
+      "genericName": "Parasetamol (Acetaminophen)",
+      "activeIngredient": "Acetaminophen",
+      "indonesianBrands": [
+        "Sanmol",
+        "Panadol",
+        "Biogesic",
+        "Tempra",
+        "Pamol"
+      ],
+      "drugClass": "obat_bebas",
+      "kfaCode": "KFA-92000101",
+      "bpomRegNo": "DBL7822201410A1",
+      "indicationsId": "Meredakan demam (antipiretik) dan nyeri ringan hingga sedang seperti sakit kepala, nyeri gigi, atau nyeri otot.",
+      "mechanismId": "Menghambat sintesis prostaglandin di sistem saraf pusat sehingga menurunkan pusat pengatur panas tubuh dan ambang rasa nyeri.",
+      "dosageForms": [
+        "Tablet 500 mg",
+        "Sirup 120 mg/5 mL",
+        "Drops",
+        "Infus (RS)"
+      ],
+      "usageReference": "Ikuti aturan pakai pada kemasan resmi atau resep dokter. Jangan melebihi batas dosis harian maksimal dewasa (umumnya <= 4 g/hari) untuk mencegah kerusakan hati.",
+      "commonSideEffects": [
+        "Mual ringan",
+        "Ruam kulit ringan (jarang)"
+      ],
+      "seriousSideEffects": [
+        "Kerusakan hati berat (hepatotoksisitas) bila dosis berlebih",
+        "Reaksi alergi kulit berat (jarang)"
+      ],
+      "boxedWarning": "Peringatan Hati: Mengonsumsi melebihi dosis harian atau bersamaan dengan obat lain yang juga mengandung parasetamol/alkohol dapat memicu gagal hati akut.",
+      "contraindications": [
+        "Gangguan fungsi hati berat",
+        "Hipersensitivitas terhadap parasetamol"
+      ],
+      "specialPopulations": {
+        "ibuHamil": "Umumnya menjadi pilihan pertama pereda demam/nyeri pada kehamilan bila digunakan jangka pendek sesuai anjuran dokter.",
+        "ibuMenyusui": "Diekskresikan dalam jumlah sangat kecil ke ASI; relatif aman sesuai dosis anjuran.",
+        "anakAnak": "Gunakan sediaan sirup/drops khusus anak dengan takaran berat badan sesuai kemasan atau dokter.",
+        "lansia": "Perhatikan kondisi fungsi hati dan kombinasi produk obat flu lain.",
+        "ginjalHati": "Kurangi dosis atau hindari pada gangguan hati berat; konsultasikan pada gangguan ginjal berat."
+      },
+      "sumber_referensi": "openFDA Drug Label (Acetaminophen) · Pionas BPOM RI · KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "drug-ibuprofen",
+      "genericName": "Ibuprofen",
+      "activeIngredient": "Ibuprofen",
+      "indonesianBrands": [
+        "Proris",
+        "Bufect",
+        "Dolofen-F",
+        "Arfen"
+      ],
+      "drugClass": "obat_bebas_terbatas",
+      "kfaCode": "KFA-92000204",
+      "bpomRegNo": "DTL9921622010A1",
+      "indicationsId": "Meredakan nyeri inflamasi (sendi, gigi, haid), bengkak, serta demam.",
+      "mechanismId": "Obat antiinflamasi nonsteroid (NSAID) yang menghambat enzim siklooksigenase (COX-1 dan COX-2) untuk menekan prostaglandin pemicu nyeri dan radang.",
+      "dosageForms": [
+        "Tablet 200 mg",
+        "Tablet 400 mg",
+        "Suspensi 100 mg/5 mL"
+      ],
+      "usageReference": "Sesuai aturan pakai pada kemasan resmi atau resep dokter. Dianjurkan diminum sesudah makan.",
+      "commonSideEffects": [
+        "Perih ulu hati",
+        "Mual",
+        "Kembung",
+        "Pusing ringan"
+      ],
+      "seriousSideEffects": [
+        "Perdarahan atau tukak lambung",
+        "Penurunan fungsi ginjal akut",
+        "Risiko kejadian kardiovaskular"
+      ],
+      "boxedWarning": "Peringatan Kardiovaskular & Saluran Cerna (FDA Boxed Warning): NSAID meningkatkan risiko trombosis kardiovaskular serius serta perdarahan/perforasi lambung. Hindari pada pasien DBD atau sebelum/sesudah operasi bypass jantung.",
+      "contraindications": [
+        "Tukak lambung aktif atau perdarahan cerna",
+        "Riwayat alergi/asma dipicu aspirin/NSAID",
+        "Kehamilan trimester ketiga",
+        "Suspek Demam Berdarah Dengue (DBD)"
+      ],
+      "specialPopulations": {
+        "ibuHamil": "Hindari terutama pada trimester ketiga karena berisiko menutup duktus arteriosus janin.",
+        "ibuMenyusui": "Masuk ke ASI dalam jumlah kecil; konsultasikan dengan dokter sebelum pemakaian.",
+        "anakAnak": "Gunakan suspensi sesuai berat badan atas anjuran dokter; hindari pada anak dehidrasi.",
+        "lansia": "Risiko perdarahan lambung dan gangguan ginjal lebih tinggi; gunakan dosis efektif terendah.",
+        "ginjalHati": "Hindari pada gagal ginjal berat atau sirosis hati."
+      },
+      "sumber_referensi": "openFDA Drug Label (Ibuprofen) · Pionas BPOM RI",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "drug-amoksisilin",
+      "genericName": "Amoksisilin",
+      "activeIngredient": "Amoxicillin",
+      "indonesianBrands": [
+        "Amoxan",
+        "Kalmoxillin",
+        "Yusimox",
+        "Topcillin"
+      ],
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92000311",
+      "bpomRegNo": "DKL8522204101A1",
+      "indicationsId": "Antibiotik golongan penisilin untuk mengobati infeksi bakteri tertentu (ISK, infeksi telinga tengah, infeksi bakteri saluran napas). Tidak efektif untuk infeksi virus seperti flu biasa.",
+      "mechanismId": "Menghambat sintesis dinding sel bakteri sehingga bakteri lisis dan mati.",
+      "dosageForms": [
+        "Kaplet 500 mg",
+        "Sirup kering 125 mg/5 mL",
+        "Sirup kering 250 mg/5 mL"
+      ],
+      "usageReference": "Sesuai resep dokter / aturan pakai pada kemasan resmi. Harus dihabiskan sesuai durasi resep dokter untuk mencegah resistensi antibiotik.",
+      "commonSideEffects": [
+        "Diare ringan",
+        "Mual",
+        "Ruam kulit ringan"
+      ],
+      "seriousSideEffects": [
+        "Reaksi anafilaksis berat (sesak, bengkak wajah/tenggorokan)",
+        "Diare berat akibat C. difficile"
+      ],
+      "boxedWarning": null,
+      "contraindications": [
+        "Riwayat alergi antibiotik penisilin atau sefalosporin berat"
+      ],
+      "specialPopulations": {
+        "ibuHamil": "Relatif aman bila diresepkan dokter untuk indikasi infeksi bakteri yang jelas.",
+        "ibuMenyusui": "Dapat masuk ke ASI dalam jumlah kecil; pantau kemungkinan diare atau sariawan pada bayi.",
+        "anakAnak": "Dosis ditentukan dokter berdasarkan berat badan anak.",
+        "lansia": "Sesuaikan dosis bila terdapat penurunan fungsi ginjal.",
+        "ginjalHati": "Penyesuaian interval dosis diperlukan pada gangguan ginjal berat."
+      },
+      "sumber_referensi": "openFDA Drug Label (Amoxicillin) · Pionas BPOM RI",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "drug-metformin",
+      "genericName": "Metformin Hidroklorida",
+      "activeIngredient": "Metformin",
+      "indonesianBrands": [
+        "Glucophage",
+        "Forbetes",
+        "Glumin",
+        "Nevox"
+      ],
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92000402",
+      "bpomRegNo": "DKL9822211017A1",
+      "indicationsId": "Terapi lini pertama Diabetes Melitus Tipe 2 untuk menurunkan kadar glukosa darah.",
+      "mechanismId": "Menurunkan produksi glukosa hati (glukoneogenesis) dan meningkatkan sensitivitas jaringan tubuh terhadap insulin.",
+      "dosageForms": [
+        "Tablet 500 mg",
+        "Tablet 850 mg",
+        "Tablet lepas lambat (XR) 500 mg"
+      ],
+      "usageReference": "Sesuai resep dokter / aturan pakai pada kemasan resmi. Umumnya diminum bersama atau segera sesudah makan untuk mengurangi keluhan perut.",
+      "commonSideEffects": [
+        "Mual",
+        "Kembung",
+        "Diare awal pemakaian",
+        "Rasa logam di mulut"
+      ],
+      "seriousSideEffects": [
+        "Asidosis laktat (sangat jarang namun mengancam nyawa)",
+        "Penurunan vitamin B12 jangka panjang"
+      ],
+      "boxedWarning": "FDA Boxed Warning (Asidosis Laktat): Dapat terjadi penumpukan asam laktat berbahaya terutama pada gangguan ginjal berat, dehidrasi berat, sepsis, atau konsumsi alkohol berlebih. Segera ke IGD jika lemas berat, nyeri otot, napas cepat, dan kedinginan.",
+      "contraindications": [
+        "Gagal ginjal berat (eGFR < 30 mL/menit)",
+        "Asidosis metabolik / ketoasidosis diabetik"
+      ],
+      "specialPopulations": {
+        "ibuHamil": "Penggunaan selama kehamilan harus di bawah pengawasan dokter spesialis.",
+        "ibuMenyusui": "Terdapat ekskresi minimal ke ASI; konsultasikan dokter.",
+        "anakAnak": "Dapat digunakan pada anak >= 10 tahun sesuai evaluasi dokter spesialis.",
+        "lansia": "Evaluasi fungsi ginjal berkala sebelum dan selama terapi.",
+        "ginjalHati": "Kontraindikasi pada gangguan ginjal berat dan penyakit hati berat."
+      },
+      "sumber_referensi": "openFDA Drug Label (Metformin) · PERKENI · BPOM RI",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "drug-amlodipin",
+      "genericName": "Amlodipin Besilat",
+      "activeIngredient": "Amlodipine",
+      "indonesianBrands": [
+        "Norvasc",
+        "Amdixal",
+        "Tensivask",
+        "Theravask"
+      ],
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92000501",
+      "bpomRegNo": "DKL0222230110A1",
+      "indicationsId": "Mengobati tekanan darah tinggi (hipertensi) dan nyeri dada akibat penyakit jantung koroner (angina).",
+      "mechanismId": "Penghambat kanal kalsium (CCB) yang melebarkan pembuluh darah sehingga aliran darah lancar dan beban kerja jantung menurun.",
+      "dosageForms": [
+        "Tablet 5 mg",
+        "Tablet 10 mg"
+      ],
+      "usageReference": "Sesuai resep dokter / aturan pakai pada kemasan resmi. Diminum teratur pada waktu yang sama setiap hari.",
+      "commonSideEffects": [
+        "Bengkak pada pergelangan kaki",
+        "Wajah memerah (flushing)",
+        "Pusing ringan",
+        "Sakit kepala"
+      ],
+      "seriousSideEffects": [
+        "Hipotensi berat (tekanan darah turun drastis)",
+        "Perburukan angina saat awal terapi pada penyakit koroner berat"
+      ],
+      "boxedWarning": null,
+      "contraindications": [
+        "Hipotensi berat",
+        "Syok kardiogenik",
+        "Stenosis aorta berat"
+      ],
+      "specialPopulations": {
+        "ibuHamil": "Hanya digunakan bila manfaat melebihi risiko sesuai pengawasan dokter.",
+        "ibuMenyusui": "Konsultasikan ke dokter sebelum mengonsumsi saat menyusui.",
+        "anakAnak": "Penggunaan pada anak hipertensi hanya atas indikasi dan dosis dokter spesialis.",
+        "lansia": "Sering dimulai dari dosis rendah karena metabolisme melambat.",
+        "ginjalHati": "Mulai dosis lebih rendah pada gangguan fungsi hati."
+      },
+      "sumber_referensi": "openFDA Drug Label (Amlodipine) · Pionas BPOM RI",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "drug-omeprazol",
+      "genericName": "Omeprazol",
+      "activeIngredient": "Omeprazole",
+      "indonesianBrands": [
+        "Losec",
+        "OMZ",
+        "Pumpitor",
+        "Ozid"
+      ],
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92000605",
+      "bpomRegNo": "DKL9722219003A1",
+      "indicationsId": "Mengatasi penyakit asam lambung (GERD), tukak lambung/duodenum, dan dispepsia berat.",
+      "mechanismId": "Penghambat pompa proton (PPI) yang menekan produksi asam lambung di sel parietal lambung secara kuat.",
+      "dosageForms": [
+        "Kapsul lepas tunda 20 mg",
+        "Serbuk injeksi 40 mg"
+      ],
+      "usageReference": "Sesuai resep dokter / aturan pakai pada kemasan resmi. Umumnya diminum 30–60 menit sebelum makan pagi.",
+      "commonSideEffects": [
+        "Sakit kepala",
+        "Mual",
+        "Kembung",
+        "Konstipasi atau diare"
+      ],
+      "seriousSideEffects": [
+        "Hipomagnesemia dan risiko fraktur pada pemakaian bertahun-tahun",
+        "Infeksi usus C. difficile"
+      ],
+      "boxedWarning": null,
+      "contraindications": [
+        "Hipersensitivitas terhadap omeprazol atau PPI lain",
+        "Pemakaian bersama rilpivirin"
+      ],
+      "specialPopulations": {
+        "ibuHamil": "Gunakan hanya bila benar-benar dibutuhkan sesuai pertimbangan dokter.",
+        "ibuMenyusui": "Diekskresikan ke ASI dalam kadar kecil; konsultasikan dokter.",
+        "anakAnak": "Hanya atas peresepan dokter anak untuk indikasi GERD/erosif esofagitis.",
+        "lansia": "Hindari pemakaian jangka panjang tanpa evaluasi medis rutin.",
+        "ginjalHati": "Pertimbangkan penyesuaian dosis pada gangguan hati berat."
+      },
+      "sumber_referensi": "openFDA Drug Label (Omeprazole) · Pionas BPOM RI",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "drug-salbutamol",
+      "genericName": "Salbutamol Sulfat (Albuterol)",
+      "activeIngredient": "Albuterol",
+      "indonesianBrands": [
+        "Ventolin",
+        "Salbuven",
+        "Lasal",
+        "Azmacon"
+      ],
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92000709",
+      "bpomRegNo": "DKI9676701068A1",
+      "indicationsId": "Pelega napas cepat pada serangan asma akut dan penyempitan bronkus (bronkospasme).",
+      "mechanismId": "Agonis reseptor beta-2 adrenergik yang merelaksasikan otot polos saluran napas secara cepat.",
+      "dosageForms": [
+        "Inhaler MDI 100 mcg/semprot",
+        "Cairan nebulizer 2.5 mg",
+        "Tablet 2 mg / 4 mg"
+      ],
+      "usageReference": "Sesuai resep dokter / aturan pakai pada kemasan resmi. Sediaan inhaler lebih dianjurkan daripada tablet karena efek samping jantung lebih kecil.",
+      "commonSideEffects": [
+        "Tangan gemetar (tremor)",
+        "Jantung berdebar",
+        "Sakit kepala"
+      ],
+      "seriousSideEffects": [
+        "Bronkospasme paradoksikal (jarang)",
+        "Hipokalemia dan takikardia berat pada dosis berlebih"
+      ],
+      "boxedWarning": null,
+      "contraindications": [
+        "Hipersensitivitas terhadap salbutamol",
+        "Ancaman abortus pada kehamilan awal (bentuk oral/IV tertentu)"
+      ],
+      "specialPopulations": {
+        "ibuHamil": "Sediaan hirup lebih aman dan sering digunakan untuk mengontrol serangan asma ibu hamil atas izin dokter.",
+        "ibuMenyusui": "Konsultasikan ke dokter; sediaan hirup memiliki paparan sistemik minimal.",
+        "anakAnak": "Gunakan inhaler dengan spacer atau nebulizer sesuai instruksi dokter.",
+        "lansia": "Waspadai palpitasi pada lansia dengan riwayat penyakit jantung atau hipertiroid.",
+        "ginjalHati": "Gunakan hati-hati pada penyakit kardiovaskular dan gangguan tiroid."
+      },
+      "sumber_referensi": "openFDA Drug Label (Albuterol) · Pionas BPOM RI",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "drug-cetirizin",
+      "genericName": "Cetirizin Hidroklorida",
+      "activeIngredient": "Cetirizine",
+      "indonesianBrands": [
+        "Incidal-OD",
+        "Cerini",
+        "Ryvel",
+        "Lerzin"
+      ],
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92000802",
+      "bpomRegNo": "DKL0022229010A1",
+      "indicationsId": "Meredakan gejala alergi seperti biduran (urtikaria), rinitis alergi, bersin, dan gatal kulit.",
+      "mechanismId": "Antihistamin generasi kedua yang memblokir reseptor histamin H1 perifer dengan efek kantuk jauh lebih minimal dibanding CTM.",
+      "dosageForms": [
+        "Tablet 10 mg",
+        "Sirup 5 mg/5 mL",
+        "Drops 10 mg/mL"
+      ],
+      "usageReference": "Sesuai resep dokter / aturan pakai pada kemasan resmi.",
+      "commonSideEffects": [
+        "Kantuk ringan",
+        "Mulut kering",
+        "Lelah"
+      ],
+      "seriousSideEffects": [
+        "Reaksi hipersensitivitas (sangat jarang)"
+      ],
+      "boxedWarning": null,
+      "contraindications": [
+        "Gagal ginjal tahap akhir (CrCl < 10 mL/menit)",
+        "Alergi cetirizin atau hidroksizin"
+      ],
+      "specialPopulations": {
+        "ibuHamil": "Konsultasikan dengan dokter sebelum pemakaian.",
+        "ibuMenyusui": "Dapat masuk ke ASI; sebaiknya hindari kecuali atas anjuran dokter.",
+        "anakAnak": "Sediaan sirup/drops tersedia sesuai usia dan berat badan dari dokter.",
+        "lansia": "Periksa fungsi ginjal; mungkin memerlukan penurunan dosis.",
+        "ginjalHati": "Kurangi frekuensi dosis pada gangguan ginjal sedang-berat."
+      },
+      "sumber_referensi": "openFDA Drug Label (Cetirizine) · Pionas BPOM RI",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "drug-asam-mefenamat",
+      "genericName": "Asam Mefenamat",
+      "activeIngredient": "Mefenamic Acid",
+      "indonesianBrands": [
+        "Ponstan",
+        "Mefinal",
+        "Pondex",
+        "Grafamic"
+      ],
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92000904",
+      "bpomRegNo": "DKL8619801809A1",
+      "indicationsId": "Pereda nyeri akut ringan hingga sedang (nyeri gigi, nyeri haid/dismenore, nyeri otot/sendi) jangka pendek.",
+      "mechanismId": "Golongan NSAID yang menghambat enzim COX untuk menekan sintesis prostaglandin pemicu nyeri.",
+      "dosageForms": [
+        "Kaplet 500 mg",
+        "Kapsul 250 mg"
+      ],
+      "usageReference": "Sesuai resep dokter / aturan pakai pada kemasan resmi. Umumnya tidak digunakan lebih dari 7 hari berturut-turut dan diminum sesudah makan.",
+      "commonSideEffects": [
+        "Nyeri ulu hati",
+        "Mual",
+        "Diare",
+        "Mengantuk"
+      ],
+      "seriousSideEffects": [
+        "Tukak atau perdarahan lambung",
+        "Gagal ginjal akut",
+        "Risiko kardiovaskular"
+      ],
+      "boxedWarning": "FDA Boxed Warning: Obat golongan NSAID dapat meningkatkan risiko serangan jantung, stroke, dan perdarahan saluran cerna yang serius. Tidak dianjurkan untuk nyeri pascaoperasi CABG atau pasien dengan riwayat maag berat.",
+      "contraindications": [
+        "Tukak lambung aktif",
+        "Penyakit radang usus",
+        "Gagal ginjal atau hati berat",
+        "Kehamilan trimester 3"
+      ],
+      "specialPopulations": {
+        "ibuHamil": "Dilarang pada trimester ketiga kehamilan; hindari kecuali atas indikasi dokter.",
+        "ibuMenyusui": "Dapat diekskresikan ke ASI; konsultasikan dokter.",
+        "anakAnak": "Tidak dianjurkan untuk anak di bawah 14 tahun.",
+        "lansia": "Risiko iritasi lambung dan gangguan ginjal meningkat.",
+        "ginjalHati": "Kontraindikasi pada gangguan ginjal atau hati berat."
+      },
+      "sumber_referensi": "openFDA Drug Label (Mefenamic Acid) · Pionas BPOM RI",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "drug-aspirin",
+      "genericName": "Asam Asetilsalisilat (Aspirin)",
+      "activeIngredient": "Aspirin",
+      "indonesianBrands": [
+        "Aspilet",
+        "Cardio Aspirin",
+        "Miniaspi",
+        "Thrombo Aspilets"
+      ],
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92001001",
+      "bpomRegNo": "DKL9322214015A1",
+      "indicationsId": "Dosis rendah digunakan sebagai antiplatelet untuk mencegah penggumpalan darah pada pasien penyakit jantung koroner atau stroke iskemik.",
+      "mechanismId": "Menghambat enzim COX-1 trombosit secara ireversibel sehingga mencegah agregasi keping darah (trombus).",
+      "dosageForms": [
+        "Tablet salut enterik 80 mg",
+        "Tablet salut enterik 100 mg"
+      ],
+      "usageReference": "Sesuai resep dokter / aturan pakai pada kemasan resmi. Jangan menghentikan terapi antiplatelet jantung tanpa izin dokter.",
+      "commonSideEffects": [
+        "Iritasi lambung ringan",
+        "Mudah memar",
+        "Mual"
+      ],
+      "seriousSideEffects": [
+        "Perdarahan lambung atau perdarahan otak",
+        "Sindrom Reye pada anak/remaja dengan infeksi virus"
+      ],
+      "boxedWarning": "Peringatan Sindrom Reye & Perdarahan: Dilarang diberikan pada anak dan remaja di bawah 18 tahun yang mengalami demam akibat infeksi virus (seperti flu, cacar air, atau DBD) karena risiko Sindrom Reye fatal.",
+      "contraindications": [
+        "Perdarahan aktif",
+        "Tukak peptik aktif",
+        "Alergi salisilat/NSAID",
+        "Anak/remaja dengan infeksi virus"
+      ],
+      "specialPopulations": {
+        "ibuHamil": "Dosis tinggi dihindari; dosis rendah kadang diresepkan dokter kandungan untuk kondisi tertentu seperti pencegahan preeklamsia.",
+        "ibuMenyusui": "Konsultasikan ke dokter; hindari dosis tinggi.",
+        "anakAnak": "Kontraindikasi untuk demam/nyeri anak kecuali indikasi khusus seperti penyakit Kawasaki di bawah pengawasan dokter.",
+        "lansia": "Pantau tanda perdarahan saluran cerna secara berkala.",
+        "ginjalHati": "Hindari pada gangguan hati berat atau gagal ginjal berat."
+      },
+      "sumber_referensi": "openFDA Drug Label (Aspirin) · Pionas BPOM RI",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "drug-warfarin",
+      "genericName": "Warfarin Natrium",
+      "activeIngredient": "Warfarin",
+      "indonesianBrands": [
+        "Simarc-2",
+        "Notisil",
+        "Warfarin Eisai"
+      ],
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92001103",
+      "bpomRegNo": "DKL9922227510A1",
+      "indicationsId": "Antikoagulan (pengencer darah) untuk mencegah dan mengobati pembekuan darah pada fibrilasi atrium, katup jantung mekanik, atau trombosis vena dalam.",
+      "mechanismId": "Menghambat sintesis faktor pembekuan darah yang bergantung pada vitamin K (faktor II, VII, IX, X) di hati.",
+      "dosageForms": [
+        "Tablet 1 mg",
+        "Tablet 2 mg",
+        "Tablet 5 mg"
+      ],
+      "usageReference": "Sesuai resep dokter / aturan pakai pada kemasan resmi. Memerlukan pemantauan laboratorium INR secara rutin dan konsistensi asupan makanan kaya vitamin K.",
+      "commonSideEffects": [
+        "Mudah memar",
+        "Gusi berdarah ringan saat menyikat gigi"
+      ],
+      "seriousSideEffects": [
+        "Perdarahan hebat internal maupun eksternal yang mengancam nyawa"
+      ],
+      "boxedWarning": "FDA Boxed Warning (Risiko Perdarahan Fatal): Warfarin dapat menyebabkan perdarahan mayor atau fatal. Lakukan pemeriksaan PT/INR rutin dan waspadai interaksi dengan banyak obat, NSAID, antibiotik, serta suplemen herbal.",
+      "contraindications": [
+        "Kehamilan (risiko cacat lahir)",
+        "Perdarahan aktif",
+        "Hipertensi berat tidak terkontrol",
+        "Pasca operasi saraf/mata terbaru"
+      ],
+      "specialPopulations": {
+        "ibuHamil": "Kontraindikasi pada kehamilan karena menembus plasenta dan berisiko teratogenik.",
+        "ibuMenyusui": "Relatif minimal masuk ke ASI, tetap harus dipantau dokter.",
+        "anakAnak": "Hanya digunakan oleh dokter spesialis anak dengan pemantauan ketat INR.",
+        "lansia": "Sangat sensitif terhadap warfarin; dosis awal lebih rendah dan pantau ketat.",
+        "ginjalHati": "Gangguan hati meningkatkan risiko perdarahan secara bermakna."
+      },
+      "sumber_referensi": "openFDA Drug Label (Warfarin) · Pionas BPOM RI",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "drug-simvastatin",
+      "genericName": "Simvastatin",
+      "activeIngredient": "Simvastatin",
+      "indonesianBrands": [
+        "Zocor",
+        "Simbado",
+        "Cholexin",
+        "Valemia"
+      ],
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92001201",
+      "bpomRegNo": "DKL0122234010A1",
+      "indicationsId": "Menurunkan kadar kolesterol LDL dan trigliserida tinggi serta mengurangi risiko serangan jantung dan stroke.",
+      "mechanismId": "Menghambat enzim HMG-CoA reduktase di hati yang berperan dalam pembentukan kolesterol.",
+      "dosageForms": [
+        "Tablet 10 mg",
+        "Tablet 20 mg",
+        "Tablet 40 mg"
+      ],
+      "usageReference": "Sesuai resep dokter / aturan pakai pada kemasan resmi. Umumnya diminum pada malam hari menjelang tidur.",
+      "commonSideEffects": [
+        "Nyeri otot ringan",
+        "Sakit kepala",
+        "Mual atau sembelit"
+      ],
+      "seriousSideEffects": [
+        "Miopati atau rabdomiolisis (kerusakan jaringan otot berat)",
+        "Peningkatan enzim hati"
+      ],
+      "boxedWarning": null,
+      "contraindications": [
+        "Penyakit hati aktif",
+        "Kehamilan dan menyusui",
+        "Pemakaian bersamaan inhibitor kuat CYP3A4"
+      ],
+      "specialPopulations": {
+        "ibuHamil": "Kontraindikasi mutlak selama kehamilan.",
+        "ibuMenyusui": "Tidak dianjurkan selama menyusui.",
+        "anakAnak": "Hanya pada hiperkolesterolemia familial oleh dokter spesialis.",
+        "lansia": "Waspadai nyeri otot dan interaksi dengan obat jantung seperti amlodipin dosis tinggi.",
+        "ginjalHati": "Kontraindikasi pada penyakit hati aktif; sesuaikan dosis pada gagal ginjal berat."
+      },
+      "sumber_referensi": "openFDA Drug Label (Simvastatin) · Pionas BPOM RI",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "drug-azitromisin",
+      "genericName": "Azitromisin Dihidrat",
+      "activeIngredient": "Azithromycin",
+      "indonesianBrands": [
+        "Zithromax",
+        "Zibramax",
+        "Azomax",
+        "Mezatrin"
+      ],
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92001307",
+      "bpomRegNo": "DKL0422239010A1",
+      "indicationsId": "Antibiotik makrolida untuk infeksi bakteri saluran napas, kulit, atau demam tifoid tanpa komplikasi tertentu sesuai pertimbangan dokter.",
+      "mechanismId": "Menghambat sintesis protein bakteri dengan berikatan pada subunit ribosom 50S.",
+      "dosageForms": [
+        "Tablet 250 mg",
+        "Kaplet 500 mg",
+        "Sirup kering 200 mg/5 mL"
+      ],
+      "usageReference": "Sesuai resep dokter / aturan pakai pada kemasan resmi.",
+      "commonSideEffects": [
+        "Mual",
+        "Kram perut",
+        "Diare ringan"
+      ],
+      "seriousSideEffects": [
+        "Gangguan irama jantung (pemanjangan interval QT)",
+        "Reaksi alergi berat"
+      ],
+      "boxedWarning": null,
+      "contraindications": [
+        "Riwayat ikterus kolestatik akibat azitromisin",
+        "Hipersensitivitas antibiotik makrolida"
+      ],
+      "specialPopulations": {
+        "ibuHamil": "Gunakan hanya bila diperlukan atas keputusan dokter.",
+        "ibuMenyusui": "Konsultasikan dokter sebelum menggunakan.",
+        "anakAnak": "Dosis dihitung berdasarkan berat badan anak.",
+        "lansia": "Perhatikan risiko aritmia bila ada riwayat gangguan irama jantung.",
+        "ginjalHati": "Hati-hati pada gangguan fungsi hati karena ekskresi utama lewat empedu."
+      },
+      "sumber_referensi": "openFDA Drug Label (Azithromycin) · Pionas BPOM RI",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "drug-oralit",
+      "genericName": "Garam Rehidrasi Oral (Oralit)",
+      "activeIngredient": "Oral Rehydration Salts",
+      "indonesianBrands": [
+        "Oralit Kimia Farma",
+        "Pharolit",
+        "Renalyte",
+        "Pedialyte"
+      ],
+      "drugClass": "obat_bebas",
+      "kfaCode": "KFA-92001401",
+      "bpomRegNo": "DBL7212405523A1",
+      "indicationsId": "Menggantikan cairan dan elektrolit (natrium, kalium, klorida) yang hilang akibat diare, muntah, atau demam tinggi.",
+      "mechanismId": "Glukosa dan natrium diserap bersamaan di usus halus sehingga menarik air masuk kembali ke sirkulasi tubuh.",
+      "dosageForms": [
+        "Serbuk sachet 200 mL",
+        "Larutan siap minum"
+      ],
+      "usageReference": "Larutkan 1 sachet dalam 200 mL air matang sesuai petunjuk kemasan. Minum sedikit demi sedikit hingga habis; buang sisa larutan setelah 24 jam.",
+      "commonSideEffects": [
+        "Mual bila diminum terlalu cepat sekaligus"
+      ],
+      "seriousSideEffects": [
+        "Sangat jarang; hipernatremia bila pengenceran air kurang dari takaran"
+      ],
+      "boxedWarning": null,
+      "contraindications": [
+        "Muntah terus-menerus tak terkendali",
+        "Penurunan kesadaran atau ileus paralitik (butuh cairan infus IGD)"
+      ],
+      "specialPopulations": {
+        "ibuHamil": "Aman untuk rehidrasi oral selama kehamilan.",
+        "ibuMenyusui": "Aman digunakan selama menyusui.",
+        "anakAnak": "Terapi utama pencegahan dehidrasi diare anak sesuai takaran usia/berat.",
+        "lansia": "Aman; pantau asupan pada pasien gagal jantung atau gagal ginjal.",
+        "ginjalHati": "Konsultasikan dokter pada gagal ginjal dengan pembatasan cairan/kalium."
+      },
+      "sumber_referensi": "WHO Oral Rehydration Salts · Kemenkes RI · BPOM RI",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "drug-loperamid",
+      "genericName": "Loperamid Hidroklorida",
+      "activeIngredient": "Loperamide",
+      "indonesianBrands": [
+        "Imodium",
+        "Lodia",
+        "Lopamid",
+        "Colidium"
+      ],
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92001502",
+      "bpomRegNo": "DKL9022210110A1",
+      "indicationsId": "Mengurangi frekuensi buang air besar pada diare akut non-infektif tertentu atau diare kronis dewasa.",
+      "mechanismId": "Memperlambat gerakan peristaltik usus sehingga waktu transit memanjang dan penyerapan air meningkat.",
+      "dosageForms": [
+        "Tablet salut selaput 2 mg",
+        "Kapsul 2 mg"
+      ],
+      "usageReference": "Sesuai resep dokter / aturan pakai pada kemasan resmi. Tidak untuk diare berdarah atau demam tinggi.",
+      "commonSideEffects": [
+        "Sembelit",
+        "Kram perut",
+        "Pusing",
+        "Mulut kering"
+      ],
+      "seriousSideEffects": [
+        "Megakolon toksik bila digunakan pada disentri",
+        "Gangguan irama jantung fatal pada overdosis"
+      ],
+      "boxedWarning": "FDA Boxed Warning (Toksisitas Jantung): Penggunaan dosis lebih tinggi dari anjuran dapat menyebabkan henti jantung, torsades de pointes, dan kematian mendadak.",
+      "contraindications": [
+        "Diare berdarah/disentri dengan demam tinggi",
+        "Anak usia di bawah 2 tahun",
+        "Kolitis ulseratif akut"
+      ],
+      "specialPopulations": {
+        "ibuHamil": "Sebaiknya dihindari terutama trimester pertama kecuali atas instruksi dokter.",
+        "ibuMenyusui": "Tidak dianjurkan.",
+        "anakAnak": "Kontraindikasi pada bayi/balita < 2 tahun; penggunaan anak hanya atas pengawasan dokter.",
+        "lansia": "Waspadai dehidrasi dan sembelit berat.",
+        "ginjalHati": "Gunakan hati-hati pada gangguan fungsi hati."
+      },
+      "sumber_referensi": "openFDA Drug Label (Loperamide) · Pionas BPOM RI",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "drug-deksametason",
+      "genericName": "Deksametason",
+      "activeIngredient": "Dexamethasone",
+      "indonesianBrands": [
+        "Kalmethasone",
+        "Cortidex",
+        "Dexaharsen",
+        "Indexon"
+      ],
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92001604",
+      "bpomRegNo": "DKL8822208810A1",
+      "indicationsId": "Kortikosteroid kuat untuk peradangan berat, eksaserbasi asma, alergi berat, dan kondisi autoimun tertentu.",
+      "mechanismId": "Menekan berbagai mediator peradangan dan respons sistem imun tubuh.",
+      "dosageForms": [
+        "Tablet 0.5 mg",
+        "Tablet 0.75 mg",
+        "Injeksi 5 mg/mL"
+      ],
+      "usageReference": "Sesuai resep dokter / aturan pakai pada kemasan resmi. Tidak boleh dibeli bebas sebagai obat pegal linu/penggemuk badan, dan pemakaian jangka panjang tidak boleh dihentikan mendadak.",
+      "commonSideEffects": [
+        "Peningkatan nafsu makan",
+        "Sulit tidur",
+        "Perih lambung",
+        "Peningkatan gula darah"
+      ],
+      "seriousSideEffects": [
+        "Supresi kelenjar adrenal (sindrom Cushing)",
+        "Osteoporosis",
+        "Tukak lambung",
+        "Rentan infeksi berat"
+      ],
+      "boxedWarning": null,
+      "contraindications": [
+        "Infeksi jamur sistemik tidak terobati",
+        "Hipersensitivitas deksametason"
+      ],
+      "specialPopulations": {
+        "ibuHamil": "Gunakan hanya atas pertimbangan dokter spesialis.",
+        "ibuMenyusui": "Dapat memengaruhi produksi ASI dan bayi pada dosis tinggi/lama.",
+        "anakAnak": "Pemakaian jangka panjang dapat menghambat pertumbuhan tulang anak.",
+        "lansia": "Tingkatkan pemantauan tekanan darah, gula darah, dan kepadatan tulang.",
+        "ginjalHati": "Gunakan hati-hati pada hipertensi, diabetes, dan gangguan hati/ginjal."
+      },
+      "sumber_referensi": "openFDA Drug Label (Dexamethasone) · Pionas BPOM RI",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "drug-antasida",
+      "genericName": "Antasida DOEN (Al(OH)3 + Mg(OH)2)",
+      "activeIngredient": "Aluminum Hydroxide and Magnesium Hydroxide",
+      "indonesianBrands": [
+        "Promag",
+        "Mylanta",
+        "Polysilane",
+        "Antasida DOEN"
+      ],
+      "drugClass": "obat_bebas",
+      "kfaCode": "KFA-92001701",
+      "bpomRegNo": "DBL7811601263A1",
+      "indicationsId": "Meredakan cepat nyeri ulu hati, rasa panas di dada (heartburn), dan kembung akibat asam lambung.",
+      "mechanismId": "Basa lemah yang menetralkan asam lambung (HCl) secara langsung di rongga lambung.",
+      "dosageForms": [
+        "Tablet kunyah",
+        "Suspensi cair"
+      ],
+      "usageReference": "Ikuti aturan pakai pada kemasan resmi atau dokter. Tablet kunyah harus dikunyah halus sebelum ditelan. Beri jarak 2 jam jika minum obat lain.",
+      "commonSideEffects": [
+        "Sembelit (dari aluminium) atau feses lembek (dari magnesium)"
+      ],
+      "seriousSideEffects": [
+        "Penumpukan aluminium/magnesium pada pasien gagal ginjal berat"
+      ],
+      "boxedWarning": null,
+      "contraindications": [
+        "Gagal ginjal berat",
+        "Hipofosfatemia berat"
+      ],
+      "specialPopulations": {
+        "ibuHamil": "Umumnya relatif aman untuk meredakan heartburn kehamilan jangka pendek sesuai saran dokter.",
+        "ibuMenyusui": "Penyerapan sistemik sangat minimal; relatif aman.",
+        "anakAnak": "Ikuti batas usia pada kemasan atau arahan dokter anak.",
+        "lansia": "Periksa fungsi ginjal bila digunakan sering.",
+        "ginjalHati": "Hindari pemakaian rutin pada gagal ginjal kronis."
+      },
+      "sumber_referensi": "openFDA Antacid Monograph · Pionas BPOM RI",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "drug-ctm",
+      "genericName": "Klorfeniramin Maleat (CTM)",
+      "activeIngredient": "Chlorpheniramine",
+      "indonesianBrands": [
+        "CTM Pim",
+        "Cohistan",
+        "Alleron"
+      ],
+      "drugClass": "obat_bebas_terbatas",
+      "kfaCode": "KFA-92001802",
+      "bpomRegNo": "DTL7219912210A1",
+      "indicationsId": "Meredakan gejala alergi seperti bersin, hidung meler, mata berair, dan gatal kulit.",
+      "mechanismId": "Antihistamin generasi pertama yang memblokir reseptor H1 dan menembus sawar darah otak sehingga menimbulkan efek kantuk.",
+      "dosageForms": [
+        "Tablet 4 mg"
+      ],
+      "usageReference": "Sesuai aturan pakai pada kemasan resmi atau dokter. Jangan mengemudi atau mengoperasikan mesin setelah minum obat ini karena menyebabkan kantuk kuat.",
+      "commonSideEffects": [
+        "Mengantuk berat",
+        "Mulut kering",
+        "Pandangan sedikit kabur"
+      ],
+      "seriousSideEffects": [
+        "Retensi urine pada pembesaran prostat",
+        "Kebingungan pada lansia"
+      ],
+      "boxedWarning": null,
+      "contraindications": [
+        "Serangan asma akut",
+        "Glaukoma sudut tertutup",
+        "Pembesaran prostat dengan retensi urine"
+      ],
+      "specialPopulations": {
+        "ibuHamil": "Konsultasikan ke dokter terlebih dahulu.",
+        "ibuMenyusui": "Dapat mengurangi produksi ASI dan membuat bayi mengantuk.",
+        "anakAnak": "Hati-hati risiko eksitasi paradoksikal; tidak untuk bayi < 2 tahun tanpa dokter.",
+        "lansia": "Hindari bila memungkinkan karena risiko jatuh dan kebingungan antikolinergik.",
+        "ginjalHati": "Gunakan hati-hati pada gangguan hati berat."
+      },
+      "sumber_referensi": "openFDA Drug Label (Chlorpheniramine) · Pionas BPOM RI",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "drug-tolakangin",
+      "genericName": "Ekstrak Herbal Terstandar (Jahe, Adas, Daun Mint, Madu)",
+      "activeIngredient": "Zingiber officinale / Foeniculum vulgare Extract",
+      "indonesianBrands": [
+        "Tolak Angin Cair",
+        "Antangin JRG"
+      ],
+      "drugClass": "herbal_suplemen",
+      "kfaCode": "KFA-OHT-00101",
+      "bpomRegNo": "HT122600301",
+      "indicationsId": "Obat Herbal Terstandar (OHT) untuk membantu meredakan gejala masuk angin seperti kembung, mual, tenggorokan kering, dan badan meriang ringan.",
+      "mechanismId": "Kombinasi minyak atsiri jahe, adas, dan mentol memberi efek karminatif (mengurangi gas saluran cerna) dan menghangatkan tubuh.",
+      "dosageForms": [
+        "Cairan obat dalam sachet 15 mL",
+        "Tablet herbal"
+      ],
+      "usageReference": "Ikuti aturan pakai pada kemasan resmi BPOM.",
+      "commonSideEffects": [
+        "Rasa hangat di perut",
+        "Sendawa"
+      ],
+      "seriousSideEffects": [
+        "Reaksi alergi pada individu sensitif komponen herbal/madu"
+      ],
+      "boxedWarning": null,
+      "contraindications": [
+        "Alergi komponen ekstrak tanaman atau produk lebah",
+        "Gangguan ginjal berat (hindari konsumsi berlebihan)"
+      ],
+      "specialPopulations": {
+        "ibuHamil": "Konsultasikan terlebih dahulu dengan dokter kandungan sebelum mengonsumsi produk jamu/OHT.",
+        "ibuMenyusui": "Konsultasikan dokter bila dikonsumsi rutin.",
+        "anakAnak": "Gunakan varian khusus anak sesuai takaran usia di kemasan.",
+        "lansia": "Perhatikan kandungan gula/madu pada penderita diabetes.",
+        "ginjalHati": "Gunakan secukupnya dan hentikan jika muncul keluhan."
+      },
+      "sumber_referensi": "Registrasi Obat Herbal Terstandar BPOM RI · Formularium Ramuan Obat Tradisional Indonesia",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "drug-curcuma",
+      "genericName": "Ekstrak Temulawak (Curcuma xanthorrhiza)",
+      "activeIngredient": "Curcuma xanthorrhiza Extract",
+      "indonesianBrands": [
+        "Curcuma Force",
+        "Curcuma Plus",
+        "Temulawak Sido Muncul"
+      ],
+      "drugClass": "herbal_suplemen",
+      "kfaCode": "KFA-SUP-00208",
+      "bpomRegNo": "TR042531141",
+      "indicationsId": "Suplemen / jamu tradisional untuk membantu memelihara kesehatan fungsi hati dan memperbaiki nafsu makan.",
+      "mechanismId": "Senyawa kurkuminoid dan xanthorrhizol berperan sebagai antioksidan ringan dan koleretik (merangsang aliran empedu).",
+      "dosageForms": [
+        "Tablet salut selaput 20 mg ekstrak",
+        "Sirup suplemen"
+      ],
+      "usageReference": "Ikuti aturan pakai pada kemasan resmi. Bukan pengganti obat medis untuk penyakit liver akut/kronis.",
+      "commonSideEffects": [
+        "Rasa tidak nyaman ringan di lambung pada sebagian orang"
+      ],
+      "seriousSideEffects": [
+        "Kolik empedu pada pasien batu empedu yang menyumbat saluran"
+      ],
+      "boxedWarning": null,
+      "contraindications": [
+        "Penyumbatan saluran empedu (batu empedu obstruktif)",
+        "Hipersensitivitas ekstrak kurkuma"
+      ],
+      "specialPopulations": {
+        "ibuHamil": "Gunakan hanya atas persetujuan dokter.",
+        "ibuMenyusui": "Konsultasikan dokter sebelum pemakaian rutin.",
+        "anakAnak": "Gunakan sediaan sirup suplemen anak sesuai batas usia kemasan.",
+        "lansia": "Waspadai potensi interaksi ringan jika mengonsumsi obat pengencer darah.",
+        "ginjalHati": "Meski mendukung fungsi hati, pasien sirosis/hepatitis aktif wajib berkonsultasi dokter."
+      },
+      "sumber_referensi": "BPOM RI Daftar Suplemen & Obat Tradisional · Kemenkes RI",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "drug-rifampisin",
+      "genericName": "Rifampisin",
+      "activeIngredient": "Rifampin",
+      "indonesianBrands": [
+        "Rifamtibi",
+        "Rimactane",
+        "Paket OAT FDC Pemerintah"
+      ],
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92001901",
+      "bpomRegNo": "DKL8722207709A1",
+      "indicationsId": "Antibiotik utama dalam paduan Obat Anti Tuberkulosis (OAT) untuk mengobati TB paru dan ekstraparu.",
+      "mechanismId": "Menghambat enzim RNA polimerase bakteri Mycobacterium tuberculosis sehingga menghentikan pembelahan bakteri.",
+      "dosageForms": [
+        "Kapsul 300 mg",
+        "Kaplet 450 mg / 600 mg",
+        "Tablet Kombinasi (FDC)"
+      ],
+      "usageReference": "Sesuai resep dokter / aturan pakai pada kemasan resmi dan program DOTS Puskesmas/RS.",
+      "commonSideEffects": [
+        "Urine, air mata, keringat berubah warna menjadi merah-oranye (normal dan tidak berbahaya)",
+        "Mual ringan"
+      ],
+      "seriousSideEffects": [
+        "Gangguan fungsi hati (hepatitis imbas obat — mata kuning, muntah hebat)",
+        "Penurunan trombosit"
+      ],
+      "boxedWarning": null,
+      "contraindications": [
+        "Ikterus (penyakit kuning) aktif",
+        "Pemakaian bersamaan obat antivirus HIV/HCV tertentu yang kontraindikasi"
+      ],
+      "specialPopulations": {
+        "ibuHamil": "Digunakan sebagai bagian penting paduan terapi TB kehamilan di bawah pengawasan ketat dokter.",
+        "ibuMenyusui": "Ibu menyusui dengan pengobatan TB tetap dapat menyusui sesuai panduan dokter.",
+        "anakAnak": "Dosis dihitung ketat berdasarkan berat badan anak.",
+        "lansia": "Pantau fungsi hati lebih sering karena risiko hepatotoksisitas meningkat.",
+        "ginjalHati": "Evaluasi SGOT/SGPT berkala; hentikan segera bila muncul gejala gangguan hati dan lapor dokter."
+      },
+      "sumber_referensi": "openFDA Drug Label (Rifampin) · Kemenkes RI Pedoman Nasional TBC",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "drug-melatonin",
+      "genericName": "Melatonin",
+      "activeIngredient": "Melatonin",
+      "indonesianBrands": [
+        "Melatonin Suplemen",
+        "Natrol Melatonin (Impor Terdaftar)"
+      ],
+      "drugClass": "herbal_suplemen",
+      "kfaCode": "KFA-SUP-00315",
+      "bpomRegNo": "SI194510011",
+      "indicationsId": "Membantu mengatur siklus tidur-bangun (ritme sirkadian), jet lag, dan kesulitan memulai tidur jangka pendek.",
+      "mechanismId": "Analog hormon alami kelenjar pineal yang memberi sinyal gelap/malam ke otak untuk memicu kantuk.",
+      "dosageForms": [
+        "Tablet 1 mg",
+        "Tablet 3 mg",
+        "Tablet kunyah"
+      ],
+      "usageReference": "Ikuti aturan pakai pada kemasan resmi (umumnya 30–60 menit sebelum tidur). Jangan mengemudi setelah mengonsumsi.",
+      "commonSideEffects": [
+        "Mengantuk di pagi hari",
+        "Sakit kepala ringan",
+        "Mimpi terasa nyata"
+      ],
+      "seriousSideEffects": [
+        "Jarang; dapat memengaruhi tekanan darah atau kadar gula jika berinteraksi dengan obat lain"
+      ],
+      "boxedWarning": null,
+      "contraindications": [
+        "Penyakit autoimun berat (konsultasi dokter)",
+        "Hipersensitivitas komponen"
+      ],
+      "specialPopulations": {
+        "ibuHamil": "Belum cukup bukti keamanan; hindari selama kehamilan.",
+        "ibuMenyusui": "Sebaiknya dihindari.",
+        "anakAnak": "Tidak diberikan kepada anak tanpa rekomendasi dokter spesialis.",
+        "lansia": "Gunakan dosis serendah mungkin untuk menghindari kantuk pagi dan risiko jatuh.",
+        "ginjalHati": "Gunakan hati-hati pada gangguan hati karena metabolisme melatonin terjadi di hati."
+      },
+      "sumber_referensi": "NIH NCCIH · Referensi Suplemen Tidur & Sirkadian",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    }
+  ],
+  "interactions": [
+    {
+      "id": "int-warfarin-aspirin",
+      "ingredientA": "Warfarin",
+      "ingredientB": "Aspirin",
+      "severity": "Berat",
+      "summaryId": "Risiko perdarahan serius (saluran cerna, otak, memar luas) meningkat sangat tajam bila warfarin dan aspirin dikombinasikan.",
+      "mechanismId": "Warfarin menghambat faktor pembekuan darah sedangkan aspirin menghambat agregasi trombosit serta mengiritasi mukosa lambung.",
+      "recommendationId": "Hindari kombinasi kecuali atas instruksi khusus kardiolog dengan pemantauan INR sangat ketat dan pelindung lambung.",
+      "sumber_referensi": "openFDA Drug Label (Warfarin / Aspirin)",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "int-warfarin-ibuprofen",
+      "ingredientA": "Warfarin",
+      "ingredientB": "Ibuprofen",
+      "severity": "Berat",
+      "summaryId": "Kombinasi antikoagulan warfarin dengan NSAID ibuprofen meningkatkan risiko perdarahan lambung dan perdarahan sistemik secara drastis.",
+      "mechanismId": "NSAID merusak lapisan pelindung lambung, menghambat fungsi trombosit, dan dapat meningkatkan efek antikoagulan warfarin.",
+      "recommendationId": "Hindari ibuprofen saat sedang mengonsumsi warfarin. Konsultasikan ke dokter untuk alternatif pereda nyeri yang lebih aman.",
+      "sumber_referensi": "openFDA Drug Label (Warfarin / Ibuprofen)",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "int-warfarin-mefenamic",
+      "ingredientA": "Warfarin",
+      "ingredientB": "Mefenamic Acid",
+      "severity": "Berat",
+      "summaryId": "Asam mefenamat dapat meningkatkan nilai INR dan memperbesar risiko perdarahan saluran cerna pada pengguna warfarin.",
+      "mechanismId": "Pergeseran ikatan protein plasma dan penghambatan agregasi platelet serta iritasi mukosa lambung.",
+      "recommendationId": "Hindari penggunaan bersamaan; segera konsultasikan dokter atau apoteker.",
+      "sumber_referensi": "openFDA Drug Label (Warfarin / Mefenamic Acid)",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "int-warfarin-rifampin",
+      "ingredientA": "Warfarin",
+      "ingredientB": "Rifampin",
+      "severity": "Berat",
+      "summaryId": "Rifampisin mempercepat pemecahan warfarin secara drastis sehingga efek pengencer darah menurun tajam dan risiko pembekuan darah meningkat.",
+      "mechanismId": "Induksi kuat enzim hati CYP2C9 dan CYP3A4 oleh rifampisin.",
+      "recommendationId": "Memerlukan pemantauan INR berkala dan penyesuaian dosis warfarin oleh dokter selama dan setelah terapi rifampisin.",
+      "sumber_referensi": "openFDA Drug Label (Rifampin / Warfarin)",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "int-simvastatin-amlodipine",
+      "ingredientA": "Simvastatin",
+      "ingredientB": "Amlodipine",
+      "severity": "Sedang",
+      "summaryId": "Amlodipin dapat meningkatkan kadar simvastatin dalam darah sehingga menaikkan risiko nyeri atau kerusakan otot (miopati).",
+      "mechanismId": "Inhibisi ringan metabolisme CYP3A4 simvastatin oleh amlodipin.",
+      "recommendationId": "Berdasarkan label openFDA, batas dosis simvastatin umumnya tidak melebihi 20 mg/hari bila digunakan bersama amlodipin. Konsultasikan dosis ke dokter.",
+      "sumber_referensi": "openFDA Drug Label (Simvastatin)",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "int-ibuprofen-aspirin",
+      "ingredientA": "Ibuprofen",
+      "ingredientB": "Aspirin",
+      "severity": "Sedang",
+      "summaryId": "Ibuprofen dapat mengurangi efek perlindungan jantung dari aspirin dosis rendah dan menambah risiko iritasi lambung.",
+      "mechanismId": "Kompetisi pada situs ikatan COX-1 trombosit dan efek aditif iritasi mukosa lambung.",
+      "recommendationId": "Hindari pemakaian rutin bersamaan; bila diperlukan sesekali, konsultasikan pengaturan jeda waktu minum dengan dokter/apoteker.",
+      "sumber_referensi": "openFDA Drug Label (Ibuprofen / Aspirin)",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "int-dexamethasone-ibuprofen",
+      "ingredientA": "Dexamethasone",
+      "ingredientB": "Ibuprofen",
+      "severity": "Sedang",
+      "summaryId": "Menggabungkan kortikosteroid dan NSAID meningkatkan risiko tukak lambung dan perdarahan saluran cerna secara signifikan.",
+      "mechanismId": "Efek sinergis menurunkan faktor protektif mukosa lambung.",
+      "recommendationId": "Gunakan hanya bila diresepkan bersamaan dengan evaluasi dokter (sering memerlukan obat pelindung lambung).",
+      "sumber_referensi": "openFDA Drug Label (Dexamethasone / Ibuprofen)",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "int-dexamethasone-rifampin",
+      "ingredientA": "Dexamethasone",
+      "ingredientB": "Rifampin",
+      "severity": "Sedang",
+      "summaryId": "Rifampisin mempercepat metabolisme deksametason sehingga efektivitas kortikosteroid dapat berkurang.",
+      "mechanismId": "Induksi enzim mikrosomal hati oleh rifampisin.",
+      "recommendationId": "Dokter mungkin perlu mengevaluasi respons klinis dan menyesuaikan dosis deksametason.",
+      "sumber_referensi": "openFDA Drug Label (Rifampin)",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "int-antacid-azithromycin",
+      "ingredientA": "Aluminum Hydroxide and Magnesium Hydroxide",
+      "ingredientB": "Azithromycin",
+      "severity": "Ringan",
+      "summaryId": "Antasida yang mengandung aluminium dan magnesium dapat sedikit menurunkan kadar puncak penyerapan azitromisin jika diminum bersamaan.",
+      "mechanismId": "Perubahan pH lambung dan pengikatan sementara di saluran cerna.",
+      "recommendationId": "Beri jeda minimal 2 jam antara konsumsi antasida dan antibiotik azitromisin.",
+      "sumber_referensi": "openFDA Drug Label (Azithromycin)",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "int-ctm-melatonin",
+      "ingredientA": "Chlorpheniramine",
+      "ingredientB": "Melatonin",
+      "severity": "Sedang",
+      "summaryId": "Kombinasi antihistamin generasi pertama dan melatonin meningkatkan efek kantuk berlebihan, pusing, dan penurunan kewaspadaan.",
+      "mechanismId": "Efek depresi sistem saraf pusat yang bersifat aditif.",
+      "recommendationId": "Hindari aktivitas yang membutuhkan kewaspadaan tinggi (seperti berkendara) dan hindari kombinasi tanpa saran dokter.",
+      "sumber_referensi": "Referensi Farmakologi Klinis",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "int-warfarin-paracetamol",
+      "ingredientA": "Warfarin",
+      "ingredientB": "Acetaminophen",
+      "severity": "Ringan",
+      "summaryId": "Pemakaian parasetamol dosis tinggi secara terus-menerus selama beberapa hari dapat sedikit menaikkan INR pada pengguna warfarin.",
+      "mechanismId": "Metabolit parasetamol memengaruhi siklus enzim vitamin K di hati pada dosis berulang tinggi.",
+      "recommendationId": "Parasetamol tetap lebih aman dibanding NSAID bagi pengguna warfarin, namun batasi dosis dan laporkan ke dokter jika digunakan rutin > 3 hari.",
+      "sumber_referensi": "openFDA Drug Label (Warfarin)",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    }
+  ],
+  "localMappings": [
+    {
+      "id": "map-drug-parasetamol-0",
+      "brandName": "Sanmol",
+      "genericName": "Parasetamol (Acetaminophen)",
+      "activeIngredient": "Acetaminophen",
+      "drugClass": "obat_bebas",
+      "kfaCode": "KFA-92000101",
+      "bpomRegNo": "DBL7822201410A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-parasetamol-1",
+      "brandName": "Panadol",
+      "genericName": "Parasetamol (Acetaminophen)",
+      "activeIngredient": "Acetaminophen",
+      "drugClass": "obat_bebas",
+      "kfaCode": "KFA-92000101",
+      "bpomRegNo": "DBL7822201410A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-parasetamol-2",
+      "brandName": "Biogesic",
+      "genericName": "Parasetamol (Acetaminophen)",
+      "activeIngredient": "Acetaminophen",
+      "drugClass": "obat_bebas",
+      "kfaCode": "KFA-92000101",
+      "bpomRegNo": "DBL7822201410A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-parasetamol-3",
+      "brandName": "Tempra",
+      "genericName": "Parasetamol (Acetaminophen)",
+      "activeIngredient": "Acetaminophen",
+      "drugClass": "obat_bebas",
+      "kfaCode": "KFA-92000101",
+      "bpomRegNo": "DBL7822201410A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-parasetamol-4",
+      "brandName": "Pamol",
+      "genericName": "Parasetamol (Acetaminophen)",
+      "activeIngredient": "Acetaminophen",
+      "drugClass": "obat_bebas",
+      "kfaCode": "KFA-92000101",
+      "bpomRegNo": "DBL7822201410A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-ibuprofen-0",
+      "brandName": "Proris",
+      "genericName": "Ibuprofen",
+      "activeIngredient": "Ibuprofen",
+      "drugClass": "obat_bebas_terbatas",
+      "kfaCode": "KFA-92000204",
+      "bpomRegNo": "DTL9921622010A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-ibuprofen-1",
+      "brandName": "Bufect",
+      "genericName": "Ibuprofen",
+      "activeIngredient": "Ibuprofen",
+      "drugClass": "obat_bebas_terbatas",
+      "kfaCode": "KFA-92000204",
+      "bpomRegNo": "DTL9921622010A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-ibuprofen-2",
+      "brandName": "Dolofen-F",
+      "genericName": "Ibuprofen",
+      "activeIngredient": "Ibuprofen",
+      "drugClass": "obat_bebas_terbatas",
+      "kfaCode": "KFA-92000204",
+      "bpomRegNo": "DTL9921622010A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-ibuprofen-3",
+      "brandName": "Arfen",
+      "genericName": "Ibuprofen",
+      "activeIngredient": "Ibuprofen",
+      "drugClass": "obat_bebas_terbatas",
+      "kfaCode": "KFA-92000204",
+      "bpomRegNo": "DTL9921622010A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-amoksisilin-0",
+      "brandName": "Amoxan",
+      "genericName": "Amoksisilin",
+      "activeIngredient": "Amoxicillin",
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92000311",
+      "bpomRegNo": "DKL8522204101A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-amoksisilin-1",
+      "brandName": "Kalmoxillin",
+      "genericName": "Amoksisilin",
+      "activeIngredient": "Amoxicillin",
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92000311",
+      "bpomRegNo": "DKL8522204101A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-amoksisilin-2",
+      "brandName": "Yusimox",
+      "genericName": "Amoksisilin",
+      "activeIngredient": "Amoxicillin",
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92000311",
+      "bpomRegNo": "DKL8522204101A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-amoksisilin-3",
+      "brandName": "Topcillin",
+      "genericName": "Amoksisilin",
+      "activeIngredient": "Amoxicillin",
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92000311",
+      "bpomRegNo": "DKL8522204101A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-metformin-0",
+      "brandName": "Glucophage",
+      "genericName": "Metformin Hidroklorida",
+      "activeIngredient": "Metformin",
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92000402",
+      "bpomRegNo": "DKL9822211017A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-metformin-1",
+      "brandName": "Forbetes",
+      "genericName": "Metformin Hidroklorida",
+      "activeIngredient": "Metformin",
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92000402",
+      "bpomRegNo": "DKL9822211017A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-metformin-2",
+      "brandName": "Glumin",
+      "genericName": "Metformin Hidroklorida",
+      "activeIngredient": "Metformin",
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92000402",
+      "bpomRegNo": "DKL9822211017A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-metformin-3",
+      "brandName": "Nevox",
+      "genericName": "Metformin Hidroklorida",
+      "activeIngredient": "Metformin",
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92000402",
+      "bpomRegNo": "DKL9822211017A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-amlodipin-0",
+      "brandName": "Norvasc",
+      "genericName": "Amlodipin Besilat",
+      "activeIngredient": "Amlodipine",
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92000501",
+      "bpomRegNo": "DKL0222230110A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-amlodipin-1",
+      "brandName": "Amdixal",
+      "genericName": "Amlodipin Besilat",
+      "activeIngredient": "Amlodipine",
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92000501",
+      "bpomRegNo": "DKL0222230110A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-amlodipin-2",
+      "brandName": "Tensivask",
+      "genericName": "Amlodipin Besilat",
+      "activeIngredient": "Amlodipine",
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92000501",
+      "bpomRegNo": "DKL0222230110A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-amlodipin-3",
+      "brandName": "Theravask",
+      "genericName": "Amlodipin Besilat",
+      "activeIngredient": "Amlodipine",
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92000501",
+      "bpomRegNo": "DKL0222230110A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-omeprazol-0",
+      "brandName": "Losec",
+      "genericName": "Omeprazol",
+      "activeIngredient": "Omeprazole",
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92000605",
+      "bpomRegNo": "DKL9722219003A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-omeprazol-1",
+      "brandName": "OMZ",
+      "genericName": "Omeprazol",
+      "activeIngredient": "Omeprazole",
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92000605",
+      "bpomRegNo": "DKL9722219003A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-omeprazol-2",
+      "brandName": "Pumpitor",
+      "genericName": "Omeprazol",
+      "activeIngredient": "Omeprazole",
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92000605",
+      "bpomRegNo": "DKL9722219003A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-omeprazol-3",
+      "brandName": "Ozid",
+      "genericName": "Omeprazol",
+      "activeIngredient": "Omeprazole",
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92000605",
+      "bpomRegNo": "DKL9722219003A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-salbutamol-0",
+      "brandName": "Ventolin",
+      "genericName": "Salbutamol Sulfat (Albuterol)",
+      "activeIngredient": "Albuterol",
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92000709",
+      "bpomRegNo": "DKI9676701068A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-salbutamol-1",
+      "brandName": "Salbuven",
+      "genericName": "Salbutamol Sulfat (Albuterol)",
+      "activeIngredient": "Albuterol",
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92000709",
+      "bpomRegNo": "DKI9676701068A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-salbutamol-2",
+      "brandName": "Lasal",
+      "genericName": "Salbutamol Sulfat (Albuterol)",
+      "activeIngredient": "Albuterol",
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92000709",
+      "bpomRegNo": "DKI9676701068A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-salbutamol-3",
+      "brandName": "Azmacon",
+      "genericName": "Salbutamol Sulfat (Albuterol)",
+      "activeIngredient": "Albuterol",
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92000709",
+      "bpomRegNo": "DKI9676701068A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-cetirizin-0",
+      "brandName": "Incidal-OD",
+      "genericName": "Cetirizin Hidroklorida",
+      "activeIngredient": "Cetirizine",
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92000802",
+      "bpomRegNo": "DKL0022229010A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-cetirizin-1",
+      "brandName": "Cerini",
+      "genericName": "Cetirizin Hidroklorida",
+      "activeIngredient": "Cetirizine",
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92000802",
+      "bpomRegNo": "DKL0022229010A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-cetirizin-2",
+      "brandName": "Ryvel",
+      "genericName": "Cetirizin Hidroklorida",
+      "activeIngredient": "Cetirizine",
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92000802",
+      "bpomRegNo": "DKL0022229010A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-cetirizin-3",
+      "brandName": "Lerzin",
+      "genericName": "Cetirizin Hidroklorida",
+      "activeIngredient": "Cetirizine",
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92000802",
+      "bpomRegNo": "DKL0022229010A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-asam-mefenamat-0",
+      "brandName": "Ponstan",
+      "genericName": "Asam Mefenamat",
+      "activeIngredient": "Mefenamic Acid",
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92000904",
+      "bpomRegNo": "DKL8619801809A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-asam-mefenamat-1",
+      "brandName": "Mefinal",
+      "genericName": "Asam Mefenamat",
+      "activeIngredient": "Mefenamic Acid",
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92000904",
+      "bpomRegNo": "DKL8619801809A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-asam-mefenamat-2",
+      "brandName": "Pondex",
+      "genericName": "Asam Mefenamat",
+      "activeIngredient": "Mefenamic Acid",
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92000904",
+      "bpomRegNo": "DKL8619801809A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-asam-mefenamat-3",
+      "brandName": "Grafamic",
+      "genericName": "Asam Mefenamat",
+      "activeIngredient": "Mefenamic Acid",
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92000904",
+      "bpomRegNo": "DKL8619801809A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-aspirin-0",
+      "brandName": "Aspilet",
+      "genericName": "Asam Asetilsalisilat (Aspirin)",
+      "activeIngredient": "Aspirin",
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92001001",
+      "bpomRegNo": "DKL9322214015A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-aspirin-1",
+      "brandName": "Cardio Aspirin",
+      "genericName": "Asam Asetilsalisilat (Aspirin)",
+      "activeIngredient": "Aspirin",
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92001001",
+      "bpomRegNo": "DKL9322214015A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-aspirin-2",
+      "brandName": "Miniaspi",
+      "genericName": "Asam Asetilsalisilat (Aspirin)",
+      "activeIngredient": "Aspirin",
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92001001",
+      "bpomRegNo": "DKL9322214015A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-aspirin-3",
+      "brandName": "Thrombo Aspilets",
+      "genericName": "Asam Asetilsalisilat (Aspirin)",
+      "activeIngredient": "Aspirin",
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92001001",
+      "bpomRegNo": "DKL9322214015A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-warfarin-0",
+      "brandName": "Simarc-2",
+      "genericName": "Warfarin Natrium",
+      "activeIngredient": "Warfarin",
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92001103",
+      "bpomRegNo": "DKL9922227510A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-warfarin-1",
+      "brandName": "Notisil",
+      "genericName": "Warfarin Natrium",
+      "activeIngredient": "Warfarin",
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92001103",
+      "bpomRegNo": "DKL9922227510A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-warfarin-2",
+      "brandName": "Warfarin Eisai",
+      "genericName": "Warfarin Natrium",
+      "activeIngredient": "Warfarin",
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92001103",
+      "bpomRegNo": "DKL9922227510A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-simvastatin-0",
+      "brandName": "Zocor",
+      "genericName": "Simvastatin",
+      "activeIngredient": "Simvastatin",
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92001201",
+      "bpomRegNo": "DKL0122234010A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-simvastatin-1",
+      "brandName": "Simbado",
+      "genericName": "Simvastatin",
+      "activeIngredient": "Simvastatin",
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92001201",
+      "bpomRegNo": "DKL0122234010A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-simvastatin-2",
+      "brandName": "Cholexin",
+      "genericName": "Simvastatin",
+      "activeIngredient": "Simvastatin",
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92001201",
+      "bpomRegNo": "DKL0122234010A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-simvastatin-3",
+      "brandName": "Valemia",
+      "genericName": "Simvastatin",
+      "activeIngredient": "Simvastatin",
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92001201",
+      "bpomRegNo": "DKL0122234010A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-azitromisin-0",
+      "brandName": "Zithromax",
+      "genericName": "Azitromisin Dihidrat",
+      "activeIngredient": "Azithromycin",
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92001307",
+      "bpomRegNo": "DKL0422239010A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-azitromisin-1",
+      "brandName": "Zibramax",
+      "genericName": "Azitromisin Dihidrat",
+      "activeIngredient": "Azithromycin",
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92001307",
+      "bpomRegNo": "DKL0422239010A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-azitromisin-2",
+      "brandName": "Azomax",
+      "genericName": "Azitromisin Dihidrat",
+      "activeIngredient": "Azithromycin",
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92001307",
+      "bpomRegNo": "DKL0422239010A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-azitromisin-3",
+      "brandName": "Mezatrin",
+      "genericName": "Azitromisin Dihidrat",
+      "activeIngredient": "Azithromycin",
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92001307",
+      "bpomRegNo": "DKL0422239010A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-oralit-0",
+      "brandName": "Oralit Kimia Farma",
+      "genericName": "Garam Rehidrasi Oral (Oralit)",
+      "activeIngredient": "Oral Rehydration Salts",
+      "drugClass": "obat_bebas",
+      "kfaCode": "KFA-92001401",
+      "bpomRegNo": "DBL7212405523A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-oralit-1",
+      "brandName": "Pharolit",
+      "genericName": "Garam Rehidrasi Oral (Oralit)",
+      "activeIngredient": "Oral Rehydration Salts",
+      "drugClass": "obat_bebas",
+      "kfaCode": "KFA-92001401",
+      "bpomRegNo": "DBL7212405523A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-oralit-2",
+      "brandName": "Renalyte",
+      "genericName": "Garam Rehidrasi Oral (Oralit)",
+      "activeIngredient": "Oral Rehydration Salts",
+      "drugClass": "obat_bebas",
+      "kfaCode": "KFA-92001401",
+      "bpomRegNo": "DBL7212405523A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-oralit-3",
+      "brandName": "Pedialyte",
+      "genericName": "Garam Rehidrasi Oral (Oralit)",
+      "activeIngredient": "Oral Rehydration Salts",
+      "drugClass": "obat_bebas",
+      "kfaCode": "KFA-92001401",
+      "bpomRegNo": "DBL7212405523A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-loperamid-0",
+      "brandName": "Imodium",
+      "genericName": "Loperamid Hidroklorida",
+      "activeIngredient": "Loperamide",
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92001502",
+      "bpomRegNo": "DKL9022210110A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-loperamid-1",
+      "brandName": "Lodia",
+      "genericName": "Loperamid Hidroklorida",
+      "activeIngredient": "Loperamide",
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92001502",
+      "bpomRegNo": "DKL9022210110A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-loperamid-2",
+      "brandName": "Lopamid",
+      "genericName": "Loperamid Hidroklorida",
+      "activeIngredient": "Loperamide",
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92001502",
+      "bpomRegNo": "DKL9022210110A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-loperamid-3",
+      "brandName": "Colidium",
+      "genericName": "Loperamid Hidroklorida",
+      "activeIngredient": "Loperamide",
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92001502",
+      "bpomRegNo": "DKL9022210110A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-deksametason-0",
+      "brandName": "Kalmethasone",
+      "genericName": "Deksametason",
+      "activeIngredient": "Dexamethasone",
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92001604",
+      "bpomRegNo": "DKL8822208810A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-deksametason-1",
+      "brandName": "Cortidex",
+      "genericName": "Deksametason",
+      "activeIngredient": "Dexamethasone",
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92001604",
+      "bpomRegNo": "DKL8822208810A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-deksametason-2",
+      "brandName": "Dexaharsen",
+      "genericName": "Deksametason",
+      "activeIngredient": "Dexamethasone",
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92001604",
+      "bpomRegNo": "DKL8822208810A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-deksametason-3",
+      "brandName": "Indexon",
+      "genericName": "Deksametason",
+      "activeIngredient": "Dexamethasone",
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92001604",
+      "bpomRegNo": "DKL8822208810A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-antasida-0",
+      "brandName": "Promag",
+      "genericName": "Antasida DOEN (Al(OH)3 + Mg(OH)2)",
+      "activeIngredient": "Aluminum Hydroxide and Magnesium Hydroxide",
+      "drugClass": "obat_bebas",
+      "kfaCode": "KFA-92001701",
+      "bpomRegNo": "DBL7811601263A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-antasida-1",
+      "brandName": "Mylanta",
+      "genericName": "Antasida DOEN (Al(OH)3 + Mg(OH)2)",
+      "activeIngredient": "Aluminum Hydroxide and Magnesium Hydroxide",
+      "drugClass": "obat_bebas",
+      "kfaCode": "KFA-92001701",
+      "bpomRegNo": "DBL7811601263A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-antasida-2",
+      "brandName": "Polysilane",
+      "genericName": "Antasida DOEN (Al(OH)3 + Mg(OH)2)",
+      "activeIngredient": "Aluminum Hydroxide and Magnesium Hydroxide",
+      "drugClass": "obat_bebas",
+      "kfaCode": "KFA-92001701",
+      "bpomRegNo": "DBL7811601263A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-antasida-3",
+      "brandName": "Antasida DOEN",
+      "genericName": "Antasida DOEN (Al(OH)3 + Mg(OH)2)",
+      "activeIngredient": "Aluminum Hydroxide and Magnesium Hydroxide",
+      "drugClass": "obat_bebas",
+      "kfaCode": "KFA-92001701",
+      "bpomRegNo": "DBL7811601263A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-ctm-0",
+      "brandName": "CTM Pim",
+      "genericName": "Klorfeniramin Maleat (CTM)",
+      "activeIngredient": "Chlorpheniramine",
+      "drugClass": "obat_bebas_terbatas",
+      "kfaCode": "KFA-92001802",
+      "bpomRegNo": "DTL7219912210A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-ctm-1",
+      "brandName": "Cohistan",
+      "genericName": "Klorfeniramin Maleat (CTM)",
+      "activeIngredient": "Chlorpheniramine",
+      "drugClass": "obat_bebas_terbatas",
+      "kfaCode": "KFA-92001802",
+      "bpomRegNo": "DTL7219912210A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-ctm-2",
+      "brandName": "Alleron",
+      "genericName": "Klorfeniramin Maleat (CTM)",
+      "activeIngredient": "Chlorpheniramine",
+      "drugClass": "obat_bebas_terbatas",
+      "kfaCode": "KFA-92001802",
+      "bpomRegNo": "DTL7219912210A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-tolakangin-0",
+      "brandName": "Tolak Angin Cair",
+      "genericName": "Ekstrak Herbal Terstandar (Jahe, Adas, Daun Mint, Madu)",
+      "activeIngredient": "Zingiber officinale / Foeniculum vulgare Extract",
+      "drugClass": "herbal_suplemen",
+      "kfaCode": "KFA-OHT-00101",
+      "bpomRegNo": "HT122600301",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-tolakangin-1",
+      "brandName": "Antangin JRG",
+      "genericName": "Ekstrak Herbal Terstandar (Jahe, Adas, Daun Mint, Madu)",
+      "activeIngredient": "Zingiber officinale / Foeniculum vulgare Extract",
+      "drugClass": "herbal_suplemen",
+      "kfaCode": "KFA-OHT-00101",
+      "bpomRegNo": "HT122600301",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-curcuma-0",
+      "brandName": "Curcuma Force",
+      "genericName": "Ekstrak Temulawak (Curcuma xanthorrhiza)",
+      "activeIngredient": "Curcuma xanthorrhiza Extract",
+      "drugClass": "herbal_suplemen",
+      "kfaCode": "KFA-SUP-00208",
+      "bpomRegNo": "TR042531141",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-curcuma-1",
+      "brandName": "Curcuma Plus",
+      "genericName": "Ekstrak Temulawak (Curcuma xanthorrhiza)",
+      "activeIngredient": "Curcuma xanthorrhiza Extract",
+      "drugClass": "herbal_suplemen",
+      "kfaCode": "KFA-SUP-00208",
+      "bpomRegNo": "TR042531141",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-curcuma-2",
+      "brandName": "Temulawak Sido Muncul",
+      "genericName": "Ekstrak Temulawak (Curcuma xanthorrhiza)",
+      "activeIngredient": "Curcuma xanthorrhiza Extract",
+      "drugClass": "herbal_suplemen",
+      "kfaCode": "KFA-SUP-00208",
+      "bpomRegNo": "TR042531141",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-rifampisin-0",
+      "brandName": "Rifamtibi",
+      "genericName": "Rifampisin",
+      "activeIngredient": "Rifampin",
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92001901",
+      "bpomRegNo": "DKL8722207709A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-rifampisin-1",
+      "brandName": "Rimactane",
+      "genericName": "Rifampisin",
+      "activeIngredient": "Rifampin",
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92001901",
+      "bpomRegNo": "DKL8722207709A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-rifampisin-2",
+      "brandName": "Paket OAT FDC Pemerintah",
+      "genericName": "Rifampisin",
+      "activeIngredient": "Rifampin",
+      "drugClass": "obat_keras",
+      "kfaCode": "KFA-92001901",
+      "bpomRegNo": "DKL8722207709A1",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-melatonin-0",
+      "brandName": "Melatonin Suplemen",
+      "genericName": "Melatonin",
+      "activeIngredient": "Melatonin",
+      "drugClass": "herbal_suplemen",
+      "kfaCode": "KFA-SUP-00315",
+      "bpomRegNo": "SI194510011",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    },
+    {
+      "id": "map-drug-melatonin-1",
+      "brandName": "Natrol Melatonin (Impor Terdaftar)",
+      "genericName": "Melatonin",
+      "activeIngredient": "Melatonin",
+      "drugClass": "herbal_suplemen",
+      "kfaCode": "KFA-SUP-00315",
+      "bpomRegNo": "SI194510011",
+      "sumber_referensi": "Pemetaan Referensi BPOM / KFA SATUSEHAT",
+      "tanggal_pembaruan": "2026-12-01",
+      "status_verifikasi": "perlu_tinjauan_medis"
+    }
+  ]
+}
